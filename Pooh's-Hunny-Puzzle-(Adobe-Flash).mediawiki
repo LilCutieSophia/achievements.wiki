@@ -1,7 +1,7 @@
 {{DISPLAYTITLE: Pooh's Hunny Puzzle (Adobe Flash) Achievements}}
 {| class="fandom-table"
 |-
-|<img width="96" height="96" alt="Pooh's Hunny Puzzle" src="https://github.com/user-attachments/assets/43b84758-553d-41ca-b1f7-03b583af53ef" /> Pooh's Hunny Puzzle
+|[[https://github.com/MaddieKittyTV/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pooh's%20Hunny%20Puzzle.png]] Pooh's Hunny Puzzle
 |-
 |<img width="100" height="100" alt="PoohsHunnyPuzzleTitle" src="https://github.com/user-attachments/assets/3dafec17-fe5e-488d-9ebc-d9923d210326" />
 |-
