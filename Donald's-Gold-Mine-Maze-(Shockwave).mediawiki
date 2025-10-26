@@ -1,9 +1,45 @@
 {| class="fandom-table"
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Shockwave/Donald's%20Gold%20Mine%20Maze.png]] Donald's Gold Mine Maze
 |-
-N/A
+|<img width="528" height="346" alt="image" src="https://github.com/user-attachments/assets/b42bef2a-733d-414b-9dcb-b66ea4762604" />
 |}
-* Achievements made by [[ToonLink (User)|ToonLink]]
+* Achievements were created by [[ToonLink (User)|ToonLink]]
 
 == Achievements ==
-Work in Progress
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Welcome to Antarctica||1||Exploration
+|-
+|colspan="4"|Enter the cold room
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||En Route to Becoming Scrooge||1||Exploration
+|-
+|colspan="4"|Enter the gold room
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Senseless Explorer||2||Mapless
+|-
+|colspan="4"|Enter the gold room without pulling up the map
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Lost in Transist||3||Mapless
+|-
+|colspan="4"|Enter the gold room twice in a row without pulling up the map
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||A Duck of Many Talents||2||Miscellaneous
+|-
+|colspan="4"|Enter the gold room 3 times in a row
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Third Richest Duck in the World||3||Miscellaneous
+|-
+|colspan="4"|Enter the gold room 5 times in one session
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|6||12
+|}
