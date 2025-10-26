@@ -4,7 +4,8 @@
 |<img width="528" height="346" alt="image" src="https://github.com/user-attachments/assets/b42bef2a-733d-414b-9dcb-b66ea4762604" />
 |}
 * Achievements were created by [[ToonLink (User)|ToonLink]]
-
+== Description ==
+[https://disney.fandom.com/wiki/Donald_Duck Donald Duck] has gotten himself lost in a cave. Can you help him find his way out? There's only two options, the mythical gold room or the cold room.
 == Achievements ==
 {| class="fandom-table"
 !|Icon (If Supplied)
