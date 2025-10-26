@@ -1,0 +1,27 @@
+{{DISPLAYTITLE: Pooh's Hunny Puzzle (Adobe Flash) Achievements}}
+{| class="fandom-table"
+|-
+|<img width="96" height="96" alt="Pooh's Hunny Puzzle" src="https://github.com/user-attachments/assets/43b84758-553d-41ca-b1f7-03b583af53ef" /> Pooh's Hunny Puzzle
+|-
+|<img width="100" height="100" alt="PoohsHunnyPuzzleTitle" src="https://github.com/user-attachments/assets/3dafec17-fe5e-488d-9ebc-d9923d210326" />
+|-
+|}
+== Description ==
+Pooh's Hunny Puzzle is a puzzle game based on the Winnie the Pooh franchise. The goal is to match as many tiles as possible to maximize the amount of honey bees gotten out of them.
+
+== Achievements ==
+=== Main Game ===
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+
+!|XP
+|-
+|<img width="64" height="64" alt="NoBadge" src="https://github.com/user-attachments/assets/675bb713-17ed-48aa-8356-54136e4b3cd3" />||Hunny Tiles||3
+|-
+|colspan="4"|Complete 5 total rounds in one session
+|-
+|<img width="64" height="64" alt="NoBadge" src="https://github.com/user-attachments/assets/675bb713-17ed-48aa-8356-54136e4b3cd3" />||Oh, Bother||5
+|-
+|colspan="4"|Complete 10 total rounds in one session
+|}
