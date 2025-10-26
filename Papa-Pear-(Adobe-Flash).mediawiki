@@ -1,6 +1,6 @@
 {| class="fandom-table"
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/Mastery Badges/Adobe Flash/Papa Pear.png]] Papa Pear
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Papa Pear.png]] Papa Pear
 |-
 |<img width="753" height="640" alt="PapaPearScreen" src="https://github.com/user-attachments/assets/dadeeb25-a1a9-4f5e-9d8f-94b2a53111f1" />
 |-
@@ -15,47 +15,47 @@ Papa Pear is an action game where you shoot balls at pegs to clear them and aim 
 !|XP
 !|Type
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Bucket of Pears||2||Stages
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Bucket of Pears||2||Stages
 |-
 |colspan="4"|Complete a stage
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Pear University||3||Stages
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Pear University||3||Stages
 |-
 |colspan="4"|Complete 2 stages before the timer runs out
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Sweet and Sour||5||Stages
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Sweet and Sour||5||Stages
 |-
 |colspan="4"|Complete 3 stages before the timer runs out
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||That Was Pear-ly an Issue||5||Miscellaneous
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||That Was Pear-ly an Issue||5||Miscellaneous
 |-
 |colspan="4"|Break a score of 550,000
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Rate Unlimited||5||Miscellaneous
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Rate Unlimited||5||Miscellaneous
 |-
 |colspan="4"|Clear a total of 250 objects in a single game
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||I'll Take Your Entire Stock||5||Miscellaneous
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||I'll Take Your Entire Stock||5||Miscellaneous
 |-
 |colspan="4"|Reach the end of the timer with a multiplier of 8x or higher
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||I'm Going to Space!||1||Miscellaneous
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||I'm Going to Space!||1||Miscellaneous
 |-
 |colspan="4"|Get a bonus for touching the top of the screen
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Don't Hug Me, I'm Scared||2||Miscellaneous
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Don't Hug Me, I'm Scared||2||Miscellaneous
 |-
 |colspan="4"|Remove a glowing peg and light up a barrel with it
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Spawned from Nowhere||2||Miscellaneous
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Spawned from Nowhere||2||Miscellaneous
 |-
 |colspan="4"|Spawn a Papa Pear from removing a blue peg
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||The Only Crop of the Season||5||Challenge
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Only Crop of the Season||5||Challenge
 |-
 |colspan="4"|Complete any stage using 5 or less Papa Pears
 |-
-|[[https://github.com/MaddieKittyTV/achievements/blob/main/No%20Badge.png]]||Growing Up Too Fast||4||Challenge
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Growing Up Too Fast||4||Challenge
 |-
 |colspan="4"|Complete any stage without holding a charge
 |}
