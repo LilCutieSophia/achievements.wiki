@@ -32,4 +32,6 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Papa%20Pear.png]]||[[Papa Pear (Adobe Flash)|Papa Pear]]||11||40
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pooh's%20Hunny%20Puzzle.png]]||[[Pooh's Hunny Puzzle (Adobe Flash)|Pooh's Hunny Puzzle]]||11||42
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Tom%20and%20Jerry%20in%20Rig-A-Bridge.png]]||[[Tom & Jerry: Rig---A---Bridge (Adobe Flash)|Tom & Jerry: Rig-A-Bridge]]||N/A||N/A
 |}
