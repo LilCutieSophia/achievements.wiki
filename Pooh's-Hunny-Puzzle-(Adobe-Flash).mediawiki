@@ -6,6 +6,7 @@
 |<img width="100" height="100" alt="PoohsHunnyPuzzleTitle" src="https://github.com/user-attachments/assets/3dafec17-fe5e-488d-9ebc-d9923d210326" />
 |-
 |}
+* Achievements were created by [[Mexxy (User)|Mexxy]] and [[SquirtleTheTurtle (User)|SquirtleTheTurtle]]
 == Description ==
 Pooh's Hunny Puzzle is a puzzle game based on the Winnie the Pooh franchise. The goal is to match as many tiles as possible to maximize the amount of honey bees gotten out of them.
 
