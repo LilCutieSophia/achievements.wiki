@@ -1,0 +1,59 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063.png]] Mario Go-Cart 63
+|-
+|<img width="1366" height="678" alt="image" src="https://github.com/user-attachments/assets/63e23336-2e86-4eb8-9a61-59578aa46fcf" />
+|}
+== Description ==
+Mario Go-Cart 63 is a 2D platforming game where you go through 2 stages with Mario. 
+
+== Achievements ==
+{| class="fandom-table"
+!|Icon
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Green%20Hill.png]]||Where's Sonic?||1||Level
+|-
+|colspan="4"|Reach the end of Green Hill
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Rainbow%20Street.png]]||Nothing Bright Here||1||Level
+|-
+|colspan="4"|Reach the end of Rainbow Street
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Green%20Hill%20-%20No%20Jump.png]]||Cement Shoes||1||Jumpless
+|-
+|colspan="4"|Reach the end of Green Hill without jumping
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Rainbow%20Street%20-%20No%20Jump.png]]||Lonely Road||1||Jumpless
+|-
+|colspan="4"|Reach the end of Rainbow Street without jumping
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Full%20Game%20-%20No%20Jump.png]]||Wheelchair Gaming||1||Jumpless
+|-
+|colspan="4"|Complete both levels without jumping
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Full%20Game%20-%20Left.png]]||Stuck in Gear||1||Challenge
+|-
+|colspan="4"|Complete both levels while only pressing left once
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Reverse%20Sign.png]]||But I Don't Follow Rules||1||Miscellaneous
+|-
+|colspan="4"|Reach the reverse sign in Green Hill then reach the end
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Softlock%20-%20Green%20Hill.png]]||Chamber of Time||0||Miscellaneous
+|-
+|colspan="4"|Softlock Mario in Green Hill by walking off the stage
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Achievement%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063/Badges/Softlock%20-%20Rainbow%20Street.png]]||Silent Hill||0||Miscellaneous
+|-
+|colspan="4"|Softlock Mario in Rainbow Street by walking off the stage
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|9||7
+|}
