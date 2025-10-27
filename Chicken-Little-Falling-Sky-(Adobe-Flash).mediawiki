@@ -1,0 +1,47 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Chicken%20Little%20Falling%20Sky.png]] Chicken Little Falling Sky
+|-
+|<img width="721" height="500" alt="ChickenLittleFallenSky" src="https://github.com/user-attachments/assets/c1feeced-79b6-467b-960f-bf937cd2dbe2" />
+|}
+* Achievements were created by [[Mexxy (User)|Mexxy]]
+== Description ==
+Chicken Little Falling Sky is a Neopets promotional game for the movie of the same name.
+== Achievements ==
+{| class="fandom-table"
+!|Icon (If supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Sky's Falling||1||Rounds
+|-
+|colspan="4"|Earn an acorn
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Stayin' Alive||2||Rounds
+|-
+|colspan="4"|Earn two acorns
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Crazy Chicken||2||Rounds
+|-
+|colspan="4"|Earn three acorns
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Alien Invasion||2||Rounds
+|-
+|colspan="4"|Earn four aconrs
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||It Was a Recipe for Disaster||3||Rounds
+|-
+|colspan="4"|Earn all five acorns
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||I Am The Champion||4||Miscellaneous
+|-
+|colspan="4"|Earn all 5 acorns twice in a row
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|6||14
+|}
