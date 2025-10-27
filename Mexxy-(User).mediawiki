@@ -1,4 +1,10 @@
-<img width="64" height="64" alt="Max Puppy" src="https://github.com/user-attachments/assets/3a757e9d-810e-42d8-94d8-c5098d2ba15d" />
+{| class="fandom-table"
+|rowspan="4"|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/Mexxy.png|64px]]||[https://maddieverse.fandom.com/wiki/Max_Puppy Mexxy]
+|-
+|Achievement Creator
+|-
+|Moderator
+|}
 Mexxy is the username of [https://maddieverse.fandom.com/wiki/Max_Puppy Max Puppy] used on achievement sets.
 
 == Games under Mexxy ==
