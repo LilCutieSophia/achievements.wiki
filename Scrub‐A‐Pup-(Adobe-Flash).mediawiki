@@ -1,0 +1,56 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Scrub-A-Pup.png]] Scrub-A-Pup
+|-
+|<img width="801" height="433" alt="image" src="https://github.com/user-attachments/assets/59855218-cd58-4ef8-b7de-a1d515d10191" />
+|}
+* Achievements were created by [[Mexxy (User)|Mexxy]]
+== Description ==
+Scrub-A-Pup is a game based on the television series, Martha Speaks. The goal is to wash the dirty dogs.
+
+== Achievements ==
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Little Brother||1||Dogs
+|-
+|colspan="4"|Successfully clean Skits
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Don't Judge a Dog by It's Age||1||Dogs
+|-
+|colspan="4"|Successfully clean Pops
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||White as Snow||1||Dogs
+|-
+|colspan="4"|Successfully clean the Poodle
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Staring into the Void||1||Dogs
+|-
+|colspan="4"|Successfully clean the Pug
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Fluffy as a Cloud||1||Dogs
+|-
+|colspan="4"|Successfully clean the fluffy dog
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Camoflagued||1||Dogs
+|-
+|colspan="4"|Successfully clean the spotted dog
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Dog Tamer||2||Miscellaneous
+|-
+|colspan="4"|Clean all dogs in one session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||You're a Barbie Dog||2||Miscellaneous
+|-
+|colspan="4"|Use each of the treats on a dog once in a single session
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|8||10
+|}
