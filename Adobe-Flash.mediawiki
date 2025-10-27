@@ -27,7 +27,7 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Candy%20Crush.png]]||[[Candy Crush (Adobe Flash)|Candy Crush]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Chicken%20Little%20Falling%20Sky.png]]||[[Chicken Little Falling Sky (Adobe Flash)|Chicken Little Falling Sky]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Chicken%20Little%20Falling%20Sky.png]]||[[Chicken Little Falling Sky (Adobe Flash)|Chicken Little Falling Sky]]||6||14
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Disco%20Fiasco.png]]||[[Disco Fiasco (Adobe Flash)|Disco Fiasco]]||N/A||N/A
 |-
