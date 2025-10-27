@@ -1,0 +1,23 @@
+{| class="fandom-table"
+!|Console Name
+!|Total Achievement Sets
+!|Total Achievements
+|-
+|[[Adobe Flash]]||4||37
+|-
+|[[Shockwave]]||1||6
+|}
+Mobile devices are a giant blanket term for portable devices. There's been games released on mobile devices for a long time.
+== List of Games ==
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Thomas%20Game%20Pack.png]]||[[Thomas Game Pack (Mobile)|Thomas Game Pack]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Toy%20Story%20-%20Smash%20It!.png]]||[[Toy Story: Smash It! (Mobile)|Toy Story: Smash It!]]||N/A||N/A
+|}
