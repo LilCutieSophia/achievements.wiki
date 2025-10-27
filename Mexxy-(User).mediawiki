@@ -1,5 +1,5 @@
 {| class="fandom-table"
-|rowspan="4"|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/Mexxy.png|64px]]||[https://maddieverse.fandom.com/wiki/Max_Puppy Mexxy]
+|rowspan="3"|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/Mexxy.png|64px]]||[https://maddieverse.fandom.com/wiki/Max_Puppy Mexxy]
 |-
 |Achievement Creator
 |-
