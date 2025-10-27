@@ -9,15 +9,67 @@
 |}
 Mobile devices are a giant blanket term for portable devices. There's been games released on mobile devices for a long time.
 == List of Games ==
+=== Main Sets ===
 {| class="fandom-table"
 !|Icon
 !|Game Title
 !|Total Achievements
 !|Total XP
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Kitchen%20Carnage.png]]||[[Annoying Orange: Kitchen Carnage (Mobile)|Annoying Orange: Kitchen Carnage]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Splatter%20Up!.png]]||[[Annoying Orange: Splatter Up! (Mobile)|Annoying Orange: Splatter Up1]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin.png]]||[[Apple Bin (Mobile)|Apple Bin]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Bag%It!.png]]||[[Bag It! (Mobile)|Bag It!]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/BUSH'S%20Bean%20Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Dizzy%20Fruit.png]]||[[Dizzy Fruit (Mobile)|Dizzy Fruit]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Garfield%20Puzzle%20Buffet.png]]||[[Garfield Puzzle Buffet (Mobile)|Garfield Puzzle Buffet]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith.png]]||[[Granny Smith (Mobile)|Granny Smith]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jetpack%20Joyride.png]]||[[Jetpack Joyride (Mobile)|Jetpack Joyride]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Monsters%20University.png]]||[[Monsters University (Mobile)|Monsters University]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pocoyo%20Arcade%20Games.png]]||[[Pocoyo Arcade Games (Mobile)|Pocoyo Arcade Games]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle.png]]||[[Pokémon Shuffle (Mobile)|Pokémon Shuffle]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Polly%20Bubble%20Tea%20Maker.png]]||[[Polly Bubble Tea Maker (Mobile)|Polly Bubble Tea Maker]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pou.png]]||[[Pou (Mobile)|Pou]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Run%20Cow%20Run.png]]||[[Run Cow Run (Mobile)|Run Cow Run]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Shark%20Dash.png]]||[[Shark Dash (Mobile)|Shark Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Tap%20the%20Frog.png]]||[[Tap the Frog (Mobile)|Tap the Frog]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Thomas%20Game%20Pack.png]]||[[Thomas Game Pack (Mobile)|Thomas Game Pack]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Toy%20Story%20-%20Smash%20It!.png]]||[[Toy Story: Smash It! (Mobile)|Toy Story: Smash It!]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Triple%20Candy.png]]||[[Triple Candy (Mobile)|Triple Candy]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water,png]]||[[Where's My Water? (Mobile)|Where's My Water?]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Wreck-It%20Ralph.png]]||[[Wreck-It Ralph (Mobile)|Wreck-It Ralph]]||N/A||N/A
+|}
+=== Companion Sets ===
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%(No%20Reset).png]]||[[Apple Bin [No Reset] (Mobile)|Apple Bin (No Reset)]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith [High Scores] (Mobile)|Granny Smith (High Scores)]]||N/A||N/A
 |}
