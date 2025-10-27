@@ -3,7 +3,7 @@
 !|Total Achievement Sets
 !|Total Achievements
 |-
-|[[Adobe Flash]]||3||31
+|[[Adobe Flash]]||4||37
 |-
 |[[Shockwave]]||1||6
 |}
