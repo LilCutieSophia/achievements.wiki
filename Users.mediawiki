@@ -1,1 +1,20 @@
-* [[Mexxy (User)|Mexxy]]
+{| class="fandom-table"
+!|Profile Picture
+!|User Name
+!|Status
+!|Account Owner
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/Mexxy.png]]||[[Mexxy (User)|Mexxy]]||Achievement Creator||[https://maddieverse.fandom.com/wiki/Max_Puppy Max Puppy]
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/ToadyWoady.png]]||[[ToadyWoady (User)|ToadyWoady]]||Achievement Creator||[https://maddieverse.fandom.com/wiki/Toad Toad]
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/ToonLink.png]]||[[ToonLink (User)|ToonLink]]||Achievement Creator||[https://maddieverse.fandom.com/wiki/Toon_Link Toon Link]
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/KirbythePuff.png]]||[[KirbythePuff (User)|KirbythePuff]]||Achievement Creator||[https://maddieverse.fandom.com/wiki/Kirby Kirby]
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/SweetApple.png]]||[[SweetApple (User)|SweetApple]]||Achievement Creator||[https://maddieverse.fandom.com/wiki/Yoshi Yoshi]
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/KermitTheFrog.png]]||[[KermitTheFrog (User)|KermitTheFrog]]||Achievement Creator||Kermit the Frog
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Profiles/Users/SquirtleTheTurtle.png]]||[[SquirtleTheTurtle (User)|SquirtleTheTurtle]]||Achievement Creator||Squirtle
+|}
