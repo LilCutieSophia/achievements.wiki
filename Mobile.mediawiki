@@ -26,6 +26,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/BUSH'S%20Bean%20Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Disney%20Emoji%20Blitz.png]]||[[Disney Emoji Blitz (Mobile)|Disney Emoji Blitz]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Dizzy%20Fruit.png]]||[[Dizzy Fruit (Mobile)|Dizzy Fruit]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Garfield%20Puzzle%20Buffet.png]]||[[Garfield Puzzle Buffet (Mobile)|Garfield Puzzle Buffet]]||N/A||N/A
