@@ -6,6 +6,8 @@
 |[[Adobe Flash]]||5||45
 |-
 |[[Shockwave]]||1||6
+|-
+|[[Mobile]]||1||15
 |}
 Mobile devices are a giant blanket term for portable devices. There's been games released on mobile devices for a long time.
 == List of Games ==
@@ -54,7 +56,7 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Tap%20the%20Frog.png]]||[[Tap the Frog (Mobile)|Tap the Frog]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Thomas%20Game%20Pack.png]]||[[Thomas Game Pack (Mobile)|Thomas Game Pack]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Thomas%20Game%20Pack.png]]||[[Thomas Game Pack (Mobile)|Thomas Game Pack]]||15||39
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Toy%20Story%20-%20Smash%20It!.png]]||[[Toy Story: Smash It! (Mobile)|Toy Story: Smash It!]]||N/A||N/A
 |-
