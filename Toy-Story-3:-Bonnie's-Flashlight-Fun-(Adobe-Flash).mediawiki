@@ -1,0 +1,50 @@
+{| class="fandom-table"
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%203:%Bonnie's%20Flashlight%20Fun.png]] Bonnie's Flashlight Fun
+|-
+|<img width="670" height="442" alt="Bonnie'sFlashlightFun" src="https://github.com/user-attachments/assets/2677268a-3140-4ff1-acfc-3f734f54e340" />
+|}
+* Achievements were created by [[ToadyWoady (User)|ToadyWoady]]
+== Description ==
+Toy Story 3: Bonnie's Flashlight Fun is a hidden object game based around Toy Story 3. The goal is to locate 6 toys using your magic flashlight.
+== Achievements ==
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Doll Eyed||2||Nights
+|-
+|colspan="4"|Complete the first night
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Protecting the Town||2||Nights
+|-
+|colspan="4"|Complete the second night
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||No Bears in Sight||3||Nights
+|-
+|colspan="4"|Complete all 3 nights
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||He's Acting||2||Miscellaneous
+|-
+|colspan="4"|Complete the first night without Mom opening the door
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Bonnie's Home of Imaginary Friends||3||Miscellaneous
+|-
+|colspan="4"|Complete the second night without Mom opening the door
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Hello Darkness||4||Miscellaneous
+|-
+|colspan="4"|Complete the third night without Mom opening the door
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Playtime is Over||4||Miscellaneous
+|-
+|colspan="4"|Complete all 3 nights twice in a row
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|7||20
+|}
