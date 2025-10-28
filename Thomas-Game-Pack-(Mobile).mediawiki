@@ -1,0 +1,83 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Thomas%20Game%20Pack.png]] Thomas Game Pack
+|-
+|<img width="1081" height="720" alt="ThomasGamePack" src="https://github.com/user-attachments/assets/89b7e7d1-e7dc-466f-bb42-889392a1e358" />
+|}
+* Achievements were created by [[ThomasTheTrain (User)|ThomasTheTrain]]
+== Description ==
+Thomas Game Pack is a mini-game compilation released on Mobile devices. There's 3 mini-games in the package.
+== Achievements ==
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Trial Engineer||2||Matching Mission - Main
+|-
+|colspan="4"|Complete a round of Matching Mission
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Big Engines||2||Matching Mission - Miscellaneous
+|-
+|colspan="4"|In a single session, complete a round of Matching Mission with Gordon and Henry present
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Mixed Traffic||3||Matching Mission - Miscellaneous
+|-
+|colspan="4"|In a single session, complete a round of Matching Mission with Edward, James and Emily present
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Little Engines Can Do Big Things||3||Matching Mission - Miscellaneous
+|-
+|colspan="4"|In a single session, complete a round of Matching Mission with Thomas, Percy and Toby present
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Working Class||3||Matching Mission - Miscellaneous
+|-
+|colspan="4"|In a single session, complete a round of Matching Mission with Mavis, Rosie and Victor present
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Look At My Shiny Red Paint!||2||Cargo Maze
+|-
+|colspan="4"|Complete a round of Cargo Maze as James
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Six Small Wheels||2||Cargo Maze
+|-
+|colspan="4"|Complete a round of Cargo Maze as Thomas
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Backing Signals||2||Cargo Maze
+|-
+|colspan="4"|Complete a round of Cargo Maze as Percy
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Who's That Engine?||2||Engine Puzzles - Main
+|-
+|colspan="4"|Complete a round of Engine Puzzles on Easy
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Tidmouth Sheds||3||Engine Puzzles - Main
+|-
+|colspan="4"|Complete a round of Engine Puzzles on Medium
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The North Western Railway||4||Engine Puzzles - Main
+|-
+|colspan="4"|Complete a round of Engine Puzzles on Hard
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Wild Nor' Wester||2||Engine Puzzles - Miscellaneous
+|-
+|colspan="4"|In one session, assemble a puzzle of Gordon and Henry in Engine Puzzles
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Branch Line Engines||3||Engine Puzzles - Miscellaneous
+|-
+|colspan="4"|In one session, assemble a puzzle of James, Edward and Emily in Engine Puzzles
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Doesn't Mean They Don't Stand Tall||3||Engine Puzzles - Miscellaneous
+|-
+|colspan="4"|In one session, assemble a puzzle of Thomas, Percy and Toby in Engine Puzzles
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Work, Work, Work So Hard||3||Engine Puzzles - Miscellaneous
+|-
+|colspan="4"|In one session, assemble a puzzle of Mavis, Rosie and Victor in Engine Puzzles
+|}
+== Totals ==
+{| class="fandom-table
+!|Total Achievements
+!|Total XP
+|-
+|15||39
+|}
