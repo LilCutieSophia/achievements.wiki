@@ -75,7 +75,7 @@ Thomas Game Pack is a mini-game compilation released on Mobile devices. There's 
 |colspan="4"|In one session, assemble a puzzle of Mavis, Rosie and Victor in Engine Puzzles
 |}
 == Totals ==
-{| class="fandom-table
+{| class="fandom-table"
 !|Total Achievements
 !|Total XP
 |-
