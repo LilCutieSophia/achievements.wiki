@@ -6,6 +6,8 @@
 |[[Adobe Flash]]||5||45
 |-
 |[[Shockwave]]||1||6
+|-
+|[[Mobile]]||1||15
 |}
 
 Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
