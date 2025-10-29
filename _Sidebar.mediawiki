@@ -3,6 +3,7 @@
 * [[Shockwave]]
 * [[HTML5]]
 * [[Mobile]]
+* [[PC]]
 * [[Nintendo Wii]]
 * [[Nintendo Wii U]]
 * [[Nintendo Switch]]
