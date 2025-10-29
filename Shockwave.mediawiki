@@ -8,6 +8,8 @@
 |[[Shockwave]]||1||6
 |-
 |[[Mobile]]||1||15
+|-
+|[[PC]]||1||15
 |}
 Shockwave was a platform owned by Adobe that supported video games.
 == List of Games ==
