@@ -49,9 +49,9 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Hello%20Neighbor%20Alpha%202.png]]||[[Hello Neighbor Alpha 2 (PC)|Hello Neighbor Alpha 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Hello%20Neighbor%20Open%20Alpha.png]]||[[Hello Neighbor Open Alpha (PC)|Hello Neighbor Open Alpha]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Hello%20Neighbor%20Pre-Alpha.png]]||[[Hello Neighbor Pre-Alpha (PC)|Hello Neighbor Pre-Alpha]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/The%20Henry%20Stickmin%20Collection.png]]||[[The Henry Stickmin Collection (PC)||The Henry Stickmin Collection]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/The%20Henry%20Stickmin%20Collection.png]]||[[The Henry Stickmin Collection (PC)|The Henry Stickmin Collection]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Ice%20Cream%Wiggle.png]]||[[Ice Cream Wiggle (PC)|Ice Cream Wiggle]]||N/A||N/A
 |-
