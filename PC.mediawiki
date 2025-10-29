@@ -8,6 +8,8 @@
 |[[Shockwave]]||1||6
 |-
 |[[Mobile]]||1||15
+|-
+|[[PC]]||1||15
 |}
 == List of Games ==
 === Main Sets ===
@@ -29,7 +31,7 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Dirt%20Track%20Racing.png]]||[[Dirt Track Racing (PC)|Dirt Track Racing]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil.png]]||[[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil.png]]||[[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]]||15||68
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil%20DX:%20Doodler's%20Cut.png]]||[[DoodleBob and the Magic Pencil DX: Doodler's Cut (PC)|DoodleBob and the Magic Pencil DX: Doodler's Cut]]||N/A||N/A
 |-
