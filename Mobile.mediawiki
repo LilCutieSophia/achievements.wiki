@@ -8,6 +8,8 @@
 |[[Shockwave]]||1||6
 |-
 |[[Mobile]]||1||15
+|-
+|[[PC]]||1||15
 |}
 Mobile devices are a giant blanket term for portable devices. There's been games released on mobile devices for a long time.
 == List of Games ==
