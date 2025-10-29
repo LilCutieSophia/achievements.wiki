@@ -19,7 +19,13 @@
 !|Total Achievements
 !|Total XP
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Big%20Rigs:%20Over%20the%20Hill%20Racing.png]]||[[Big Rigs: Over the Hill Racing (PC)|Big Rigs: Over the Hill Racing]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Blue's%20Clues:%20Blue's%20ABC%20Time%20Activities.png]]||[[Blue's Clues: Blue's ABC Time Activities (PC)|Blue's Clues: Blue's ABC Time Activities]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Burger%20Shop.png]]||[[Burger Shop (PC)|Burger Shop]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Burger%20Shop%202.png]]||[[Burger Shop 2 (PC)|Burger Shop 2]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Cooking%20Academy,png]]||[[Cooking Academy (PC)|Cooking Academy]]||N/A||N/A
 |-
@@ -34,6 +40,10 @@
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil.png]]||[[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]]||15||68
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil%20DX:%20Doodler's%20Cut.png]]||[[DoodleBob and the Magic Pencil DX: Doodler's Cut (PC)|DoodleBob and the Magic Pencil DX: Doodler's Cut]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DuckTales%20Remastered.png]]||[[DuckTales Remastered (PC)|DuckTales Remastered]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Eggo%20Kitchen.png]]||[[Eggo Kitchen (PC)|Eggo Kitchen]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/GabCab.png]]||[[GabCab (PC)|GabCab]]||N/A||N/A
 |-
@@ -51,17 +61,44 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/PAC-MAN%20Pizza%20Parlor.png]]||[[PAC-MAN Pizza Parlor (PC)|PAC-MAN Pizza Parlor]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Piglet's%20BIG%20Game.png]]||[[Piglet's BIG Game (PC)|Piglet's BIG Game]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Sonic%20&%20Knuckles%20Collection.png]]||[[Sonic & Knuckles Collection (PC)|Sonic & Knuckles Collection]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Sonic%20R.png]]||[[Sonic R (PC)|Sonic R]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Sonic's%20Schoolhouse.png]]||[[Sonic's Schoolhouse (PC)|Sonic's Schoolhouse]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Sunky.MPEG.png]]||[[Sunky.MPEG (PC)|Sunky.MPEG]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Super%20Mario%2064%20Plus.png]]||[[Super Mario 64 Plus (PC)|Super Mario 64 Plus]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Super%20Smash%20Bros.%20Crusade.png]]||[[Super Smash Bros. Crusade (PC)|Super Smash Bros. Crusade]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Thomas%20&%20Friends:%20Building%20the%20New%20Line.png]]||[[Thomas & Friends: Building the New Line (PC)|Thomas & Friends: Building the New Line]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Thomas%20&%20Friends:%20The%20Great%20Festival%20Adventure.png]]||[[Thomas & Friends: The Great Festival Adventure (PC)|Thomas & Friends: The Great Festival Adventure]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Thomas%20&%20Friends:%20Trouble%20on%20the%20Tracks.png]]||[[Thomas & Friends: Trouble on the Tracks (PC)|Thomas & Friends: Trouble on the Tracks]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Thomas%20and%20the%20Magic%20Railroad:%20Print%20Studio.png]]||[[Thomas and the Magic Railroad: Print Studio (PC)|Thomas and the Magic Railroad: Print Studio]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Tigger's%20Honey%20Hunt.png]]||[[Tigger's Honey Hunt (PC)|Tigger's Honey Hunt]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Toy%20Story%202:%20Buzz%20Lightyear%20to%20the%20Rescue!.png]]||[[Toy Story 2: Buzz Lightyear to the Rescue! (PC)|Toy Story 2: Buzz Lightyear to the Rescue!]]||N/A||N/A
+|}
+=== Miscellaneous Sets ===
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Minecraft%204K.png]]||[[Minecraft 4K (PC)|Minecraft 4K]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Hard%20Mode.png]]||[[Plants vs. Zombies: Hard Mode [Mod] (PC)|Plants vs. Zombies: Hard Mode]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Paint%20Pack.png]]||[[Plants vs. Zombies: Paint Pack [Mod] (PC)|Plants vs. Zombies: Paint Pack]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/Hacks%20&%20Mods/Waluigi's%20Basics%20in%20Wah%20and%20Whonders.png]]||[[Waluigi's Basics in Wah and Whonders [Mod] (PC)|Waluigi's Basics in Wah and Whonders]]||N/A||N/A
 |}
