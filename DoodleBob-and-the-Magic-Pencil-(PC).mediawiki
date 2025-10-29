@@ -1,0 +1,85 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil.png]] DoodleBob and the Magic Pencil
+|-
+|<img width="641" height="481" alt="image" src="https://github.com/user-attachments/assets/012d0731-f9db-45b3-8e77-6d519e2b4592" />
+|-
+|* Also check out [[DoodleBob and the Magic Pencil DX: Doodler's Cut (PC)|DoodleBob and the Magic Pencil DX: Doodler's Cut]]
+|}
+* Achievements were created by [[RealSpongebob (User)|RealSpongebob]]
+== Description ==
+DoodleBob and the Magic Pencil is a 2008 PC game based on SpongeBob SquarePants. Plankton has made 4 doodles to mind control residents of Bikini Bottom and it's up to SpongeBob and DoodleBob to stop him!
+== Achievements ==
+{| class="fandom-table"
+!|Icon (If supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Bold and Brash||3||Bosses
+|-
+|colspan="4"|Defeat Squidward in his house and destroy his hair
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||HEY, SPONGEBOB!||3||Bosses
+|-
+|colspan="4"|Defeat Patrick in Jellyfish Fields and destroy his bubble blower
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Just Like Texas||3||Bosses
+|-
+|colspan="4"|Defeat Sandy in her treedome and destroy her acorn
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||NO, DON'T BURN ME DOLLAR!||3||Bosses
+|-
+|colspan="4"|Defeat Mr. Krabs in the Krusty Krab and destroy his dollar bill
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Super Mecha Plankton 2000||5||Bosses
+|-
+|colspan="4"|Defeat Plankton in the Chum Bucket and save Bikini Bottom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Can I Get One Day of Peace?||5||Stages - Challenge
+|-
+|colspan="4"|Reach Squidward from the beginning of his stage without losing health
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Who Are You?||5||Stages - Challenges
+|-
+|colspan="4"|Reach Patrick from the beginning of his stage without losing health
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Takin' the Rodeo Down||5||Stages - Challenges
+|-
+|colspan="4"|Reach Sandy from the beginning of her stage without losing health
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||SpongeBoy Me Bob||5||Stages - Challenges
+|-
+|colspan="4"|Reach Mr. Krabs from the beginning of his stage without losing health
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Take That, Mr. Krabs!||5||Stages - Challenges
+|-
+|colspan="4"|Reach Plankton from the beginning of his stage without losing health
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||You Belong in the Trash||5||Stages - Challenges
+|-
+|colspan="4"|Reach Squidward from the beginning of his stage without drawing with the magic pencil, killing an enemy or dropping below 50% health
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||AHHHH, HORRIBLE!||5||Stages - Challenges
+|-
+|colspan="4"|Kill all enemies and reach Patrick without drawing at the top of the screen, losing health or pressing left
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||WHAT THE BARNACLES?||1||Stages - Miscellaneous
+|-
+|colspan="4"|Enter the kitchen to the Mr. Krabs fight without using the door
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Strike When The Iron's Hot||5||Stages - Challenges
+|-
+|colspan="4"|Defeat Sandy in her treedome in 3 cycles or less
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||The Krabby Patty Secret Formula||10||Full Game
+|-
+|colspan="4"|Complete all 5 stages from a new game without losing a life or quitting out of a level
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|15||68
+|}
