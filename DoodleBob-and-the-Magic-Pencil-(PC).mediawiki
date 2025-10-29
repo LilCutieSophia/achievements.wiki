@@ -58,7 +58,7 @@ DoodleBob and the Magic Pencil is a 2008 PC game based on SpongeBob SquarePants.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||You Belong in the Trash||5||Stages - Challenges
 |-
-|colspan="4"|Reach Squidward from the beginning of his stage without drawing with the magic pencil, killing an enemy or dropping below 50% health
+|colspan="4"|Reach Squidward from the beginning of his stage without drawing with the magic pencil, erasing an enemy or dropping below 50% health
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||AHHHH, HORRIBLE!||5||Stages - Challenges
 |-
