@@ -62,7 +62,7 @@ DoodleBob and the Magic Pencil is a 2008 PC game based on SpongeBob SquarePants.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||AHHHH, HORRIBLE!||5||Stages - Challenges
 |-
-|colspan="4"|Kill all enemies and reach Patrick without drawing at the top of the screen, losing health or pressing left
+|colspan="4"|Erase all enemies and reach Patrick without drawing at the top of the screen, losing health or pressing left
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||WHAT THE BARNACLES?||1||Stages - Miscellaneous
 |-
