@@ -19,7 +19,7 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Big%20Rigs:%20Over%20the%20Hill%20Racing.png]]||[[Big Rigs: Over the Hill Racing (PC)|Big Rigs: Over the Hill Racing]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Big%20Rigs:%20Over%20the%20Road%20Racing.png]]||[[Big Rigs: Over the Road Racing (PC)|Big Rigs: Over the Road Racing]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Blue's%20Clues:%20Blue's%20ABC%20Time%20Activities.png]]||[[Blue's Clues: Blue's ABC Time Activities (PC)|Blue's Clues: Blue's ABC Time Activities]]||N/A||N/A
 |-
