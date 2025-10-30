@@ -30,11 +30,23 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/BUSH's%20Bean%20Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Despicable%20Me:%20Minion$20Rush.png]]||[[Despicable Me: Minion Rush (Mobile)|Despicable Me: Minion Rush]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Disney%20Emoji%20Blitz.png]]||[[Disney Emoji Blitz (Mobile)|Disney Emoji Blitz]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Dizzy%20Fruit.png]]||[[Dizzy Fruit (Mobile)|Dizzy Fruit]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Fruit%20Ninja.png]]||[[Fruit Ninja (Mobile)|Fruit Ninja]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Garfield%20Puzzle%20Buffet.png]]||[[Garfield Puzzle Buffet (Mobile)|Garfield Puzzle Buffet]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Geometry%20Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Geometry520Dash%20Meltdown.png]]||[[Geometry Dash Meltdown (Mobile)|Geometry Dash Meltdown]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Geometry520Dash%20SubZero.png]]||[[Geometry Dash SubZero (Mobile)|Geometry Dash SubZero]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Geometry520Dash%20World.png]]||[[Geometry Dash World (Mobile)|Geometry Dash World]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith.png]]||[[Granny Smith (Mobile)|Granny Smith]]||N/A||N/A
 |-
@@ -45,6 +57,18 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Joining%20Hands.png]]||[[Joining Hands (Mobile)|Joining Hands]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Monsters%20University.png]]||[[Monsters University (Mobile)|Monsters University]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/My%20Little%20Pony:%20Magic%20Princess.png]]||[[My Little Pony: Magic Princess (Mobile)|My Little Pony: Magic Princess]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/My%20Mammott.png]]||[[My Mammott (Mobile)|My Mammott]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/My%20PomPom.png]]||[[My PomPom (Mobile)|My PomPom]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Piggy%20Wiggy.png]]||[[Piggy Wiggy (Mobile)|Piggy Wiggy]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pineapple%20Pen.png]]||[[Pineapple Pen (Mobile)|Pineapple Pen]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pocoyo%20Arcade%20Games.png]]||[[Pocoyo Arcade Games (Mobile)|Pocoyo Arcade Games]]||N/A||N/A
 |-
@@ -77,11 +101,11 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%(No%20Reset).png]]||[[Apple Bin [No Reset] (Mobile)|Apple Bin (No Reset)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%(No%20Reset).png]]||[[Apple Bin (Mobile)#No Reset|Apple Bin (No Reset)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith [High Scores] (Mobile)|Granny Smith (High Scores)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith (Mobile)#High Scores|Granny Smith (High Scores)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle%20(UX%20Stages).png]]||[[Pokémon Shuffle [UX Stages] (Mobile)|Pokémon Shuffle (UX Stages)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle%20(UX%20Stages).png]]||[[Pokémon Shuffle (Mobile)#UX Stages|Pokémon Shuffle (UX Stages)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water%20(Minimal%20Duck%Challenge),png]]||[[Where's My Water? [Minimal Duck Challenge] (Mobile)|Where's My Water? (Minimal Duck Challenge)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water%20(Minimal%20Duck%Challenge),png]]||[[Where's My Water? (Mobile)#Minimal Duck Challenge|Where's My Water? (Minimal Duck Challenge)]]||N/A||N/A
 |}
