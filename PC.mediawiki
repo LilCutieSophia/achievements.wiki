@@ -110,3 +110,12 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Waluigi's%20Basics%20in%20Wah%20and%20Whonders.png]]||[[Waluigi's Basics in Wah and Whonders [Mod] (PC)|Waluigi's Basics in Wah and Whonders]]||N/A||N/A
 |}
+== List of Applications ==
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Applications/Tux%20Paint.png]]||[[Tux Paint (PC)|Tux Paint]]||N/A||N/A
+|}
