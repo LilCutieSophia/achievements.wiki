@@ -47,6 +47,8 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/GabCab.png]]||[[GabCab (PC)|GabCab]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Geometry%20Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hello%20Neighbor%20Alpha%202.png]]||[[Hello Neighbor Alpha 2 (PC)|Hello Neighbor Alpha 2]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hello%20Neighbor%20Pre-Alpha.png]]||[[Hello Neighbor Pre-Alpha (PC)|Hello Neighbor Pre-Alpha]]||N/A||N/A
@@ -58,6 +60,8 @@
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Insaniquarium%20Deluxe.png]]||[[Insaniquarium Deluxe (PC)|Insaniquarium Deluxe]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Joining%20Hands.png]]||[[Joining Hands (PC)|Joining Hands]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/PAC-MAN%20Pizza%20Parlor.png]]||[[PAC-MAN Pizza Parlor (PC)|PAC-MAN Pizza Parlor]]||N/A||N/A
 |-
@@ -95,6 +99,8 @@
 !|Total XP
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Minecraft%204K.png]]||[[Minecraft 4K (PC)|Minecraft 4K]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform)#Monster Book|My Singing Monsters (Monster Book)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Hard%20Mode.png]]||[[Plants vs. Zombies: Hard Mode [Mod] (PC)|Plants vs. Zombies: Hard Mode]]||N/A||N/A
 |-
