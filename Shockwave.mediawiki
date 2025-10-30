@@ -28,6 +28,8 @@ Shockwave was a platform owned by Adobe that supported video games.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Shockwave/Hamburglar's%20Bun%20Fun%20Game.png]]||[[Hamburglar's Bun Fun Game (Shockwave)|Hamburglar's Bun Fun Game]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Shockwave/Pooh's%20Hunny%20Pot%20Drop.png]]||[[Pooh's Hunny Pot Drop (Shockwave)|Pooh's Hunny Pot Drop]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Shockwave/Tarzan:%20Monkey%20Madness.png]]||[[Tarzan: Monkey Madness (Shockwave)|Tarzan: Monkey Madness]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Shockwave/Tigger's%20Bounce.png]]||[[Tigger's Bounce (Shockwave)|Tigger's Bounce]]||N/A||N/A
