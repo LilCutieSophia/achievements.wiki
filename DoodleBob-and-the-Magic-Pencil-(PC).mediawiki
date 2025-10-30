@@ -1,6 +1,6 @@
 {| class="fandom-table"
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Badges/DoodleBob%20and%20the%20Magic%20Pencil.png]] DoodleBob and the Magic Pencil
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/DoodleBob%20and%20the%20Magic%20Pencil.png]] DoodleBob and the Magic Pencil
 |-
 |<img width="641" height="481" alt="image" src="https://github.com/user-attachments/assets/012d0731-f9db-45b3-8e77-6d519e2b4592" />
 |-
