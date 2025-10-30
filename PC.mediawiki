@@ -113,7 +113,7 @@
 == List of Applications ==
 {| class="fandom-table"
 !|Icon
-!|Game Title
+!|Application Title
 !|Total Achievements
 !|Total XP
 |-
