@@ -27,5 +27,7 @@ HTML5 is a web-based platform.
 |-
 ||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Experiments.png]]||[[Cut the Rope: Experiments (HTML5)|Cut the Rope: Experiments]]||N/A||N/A
 |-
+|[[[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Gravity%20Falls:%20Take%20Back%20the%20Falls.png]]||[[Gravity Falls: Take Back the Falls (HMTL5)|Gravity Falls: Take Back the Falls]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Nick%20Jr.:%20Food%20Truck%20Festivalpng]]||[[Nick Jr.: Food Truck Festival (HTML5)|Nick Jr.: Food Truck Festival]]||N/A||N/A
 |}
