@@ -24,14 +24,6 @@ Pooh's Hunny Puzzle is a puzzle game based on the Winnie the Pooh franchise. The
 |-
 |colspan="4"|Complete 10 total rounds in one session
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Harvesting the Hunny||3||Ending
-|-
-|colspan="4"|Complete a round with a ranking of "Nice Work"
-|-
-|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Extracting the Hunny||5||Ending
-|-
-|colspan="4"|Complete a round with a ranking of "Good Job"
-|-
 |[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||As Green as the Grass||3||Colored Lines
 |-
 |colspan="4"|Line up a total of 10 green lines in one session
@@ -65,5 +57,5 @@ Pooh's Hunny Puzzle is a puzzle game based on the Winnie the Pooh franchise. The
 !|Total Achievements
 !|Total XP
 |-
-|11||42
+|9||34
 |}
