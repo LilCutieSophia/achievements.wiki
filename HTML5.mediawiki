@@ -23,9 +23,9 @@ HTML5 is a web-based platform.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Abby's%20Smoothie%20Maker.png]]||[[Abby's Smoothie Maker (HTML5)|Abby's Smoothie Maker]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Time%20Travel.png]]||[[Cut the Rope: Time Travel (HTML5)|Cut the Rope: Time Travel]]||N/A||N/A
-|-
 ||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Experiments.png]]||[[Cut the Rope: Experiments (HTML5)|Cut the Rope: Experiments]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Time%20Travel.png]]||[[Cut the Rope: Time Travel (HTML5)|Cut the Rope: Time Travel]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Gravity%20Falls:%20Take%20Back%20the%20Falls.png]]||[[Gravity Falls: Take Back the Falls (HMTL5)|Gravity Falls: Take Back the Falls]]||N/A||N/A
 |-
