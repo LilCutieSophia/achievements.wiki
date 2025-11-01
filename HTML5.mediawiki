@@ -1,0 +1,31 @@
+{| class="fandom-table"
+!|Console Name
+!|Total Achievement Sets
+!|Total Achievements
+|-
+|[[Adobe Flash]]||5||45
+|-
+|[[Shockwave]]||1||6
+|-
+|[[Mobile]]||1||15
+|-
+|[[PC]]||1||15
+|}
+
+HTML5 is a web-based platform.
+== List of Games ==
+=== Main Sets ===
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Abby's%20Smoothie%20Maker.png]]||[[Abby's Smoothie Maker (HTML5)|Abby's Smoothie Maker]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Time%20Travel.png]]||[[Cut the Rope: Time Travel (HTML5)|Cut the Rope: Time Travel]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Experiments.png]]||[[Cut the Rope: Experiments (HTML5)|Cut the Rope: Experiments]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Nick%20Jr.:%20Food%20Truck%20Festivalpng]]||[[Nick Jr.: Food Truck Festival (HTML5)|Nick Jr.: Food Truck Festival]]||N/A||N/A
+|}
