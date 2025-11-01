@@ -101,7 +101,7 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%(No%20Reset).png]]||[[Apple Bin (Mobile) [No Reset]|Apple Bin (No Reset)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%20(No%20Reset).png]]||[[Apple Bin (Mobile) [No Reset]|Apple Bin (No Reset)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith (Mobile) [High Scores]|Granny Smith (High Scores)]]||N/A||N/A
 |-
