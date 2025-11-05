@@ -109,6 +109,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith (Mobile) [High Scores]|Granny Smith (High Scores)]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle%20(UX%20Stages).png]]||[[Pokémon Shuffle (Mobile) [UX Stages]|Pokémon Shuffle (UX Stages)]]||N/A||N/A
