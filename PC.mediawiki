@@ -95,6 +95,17 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Toy%20Story%202:%20Buzz%20Lightyear%20to%20the%20Rescue!.png]]||[[Toy Story 2: Buzz Lightyear to the Rescue! (PC)|Toy Story 2: Buzz Lightyear to the Rescue!]]||N/A||N/A
 |}
+=== Companion Sets ===
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
+|}
 === Miscellaneous Sets ===
 {| class="fandom-table"
 !|Icon
@@ -103,10 +114,6 @@
 !|Total XP
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Minecraft%204K.png]]||[[Minecraft 4K (PC)|Minecraft 4K]]||N/A||N/A
-|-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
-|-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Hard%20Mode.png]]||[[Plants vs. Zombies: Hard Mode [Mod] (PC)|Plants vs. Zombies: Hard Mode]]||N/A||N/A
 |-
