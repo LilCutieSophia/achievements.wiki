@@ -22,7 +22,7 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Kitchen%20Carnage.png]]||[[Annoying Orange: Kitchen Carnage (Mobile)|Annoying Orange: Kitchen Carnage]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Splatter%20Up!.png]]||[[Annoying Orange: Splatter Up! (Mobile)|Annoying Orange: Splatter Up1]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Splatter%20Up!.png]]||[[Annoying Orange: Splatter Up! (Mobile)|Annoying Orange: Splatter Up!]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin.png]]||[[Apple Bin (Mobile)|Apple Bin]]||N/A||N/A
 |-
