@@ -30,6 +30,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/BUSH's%20Bean%20Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Candy%20Bubble%20Drop.png]]|[[Candy Bubble Drop (Mobile)|Candy Bubble Drop]]|N/A|N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Checkout%20Challenge.png]]||[[Checkout Challenge (Mobile)|Checkout Challenge]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Despicable%20Me:%20Minion$20Rush.png]]||[[Despicable Me: Minion Rush (Mobile)|Despicable Me: Minion Rush]]||N/A||N/A
@@ -53,6 +55,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith.png]]||[[Granny Smith (Mobile)|Granny Smith]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jelly%20Glutton.png]]|[[Jelly Glutton (Mobile)|Jelly Glutton]]|N/A|N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jetpack%20Joyride.png]]||[[Jetpack Joyride (Mobile)|Jetpack Joyride]]||N/A||N/A
 |-
