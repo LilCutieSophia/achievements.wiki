@@ -1,0 +1,58 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Pigeon Trouble.png]] Pigeon Trouble
+|-
+|<img width="753" height="640" alt="PidgeonTroubleScreen" src="https://github.com/user-attachments/assets/57f6a68a-5567-4a44-b20f-fcfb4c98646a" />
+|-
+|}
+* Achievements were created by [[Mr_Bill (User)|Mr_Bill]]
+
+== Description ==
+🎵 Doin' the... pigeon 🎵 Help Bert after his place is messed up by pesky pigeons!
+
+== Achievements ==
+{| class="fandom-table"
+!|Icon
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Winner Winner!||1||Completion
+|-
+|colspan="4"|Complete a round with the "Wonderful W" item list
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Takin' No L's!||1||Completion
+|-
+|colspan="4"|Complete a round with the "The Letter L Lover's Luncheon" item list
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Stop the Cap||1||Completion
+|-
+|colspan="4"|Complete a round with the "Bottle Cap Collector's Meeting" item list
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Not Chess Though||1||Completion
+|-
+|colspan="4"|Complete a round with the "Checkers Board" item list
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Scrapbooking||1||Completion
+|-
+|colspan="4"|Complete a round with the "Paper Clip Collection" item list
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Artist's Block||1||Completion
+|-
+|colspan="4"|Complete a round with the "Art Project" item list
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Ernie Doesn't Know||2||Challenge
+|-
+|colspan="4"|Complete a round with the any item set without making a mistake
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Bird Watching||3||Challenge
+|-
+|colspan="4"|Complete a total of 5 rounds
+|}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|8||11
+|}
