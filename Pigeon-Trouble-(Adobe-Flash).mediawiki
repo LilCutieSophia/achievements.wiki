@@ -17,9 +17,6 @@
 !|XP
 !|Type
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Winner Winner!||1||Completion
-|-
-|colspan="4"|Complete a round with the "Wonderful W" item list
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Takin' No L's!||1||Completion
 |-
@@ -54,5 +51,7 @@
 !|Total Achievements
 !|Total XP
 |-
-|8||11
+|7||10
 |}
+== Side Notes ==
+Using FFDec, there's a scenario about the Letter W but it's not unknown if flash players can have it rolled or if it's the scenario that freezes the game.
