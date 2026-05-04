@@ -3,7 +3,7 @@
 !|Total Achievement Sets
 !|Total Achievements
 |-
-|[[Adobe Flash]]||6||51
+|[[Adobe Flash]]||6||50
 |-
 |[[Shockwave]]||1||6
 |-
@@ -48,7 +48,7 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Papa%20Pear.png]]||[[Papa Pear (Adobe Flash)|Papa Pear]]||11||40
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pigeon%20Trouble.png]]||[[Pigeon Trouble (Adobe Flash)|Pigeon Trouble]]||8||11
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pigeon%20Trouble.png]]||[[Pigeon Trouble (Adobe Flash)|Pigeon Trouble]]||7||10
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pillsbury%20-%20Toaster%20Strudel:%20Breakfast%20Rush.png]]||[[Pillsbury Toaster Strudel: Breakfast Rush (Adobe Flash)|Pillsbury - Toaster Strudel: Breakfast Rush]]||N/A||N/A
 |-
