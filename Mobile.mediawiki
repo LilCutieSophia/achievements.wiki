@@ -56,6 +56,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hungry%20MonstR.png]]||[[Hungry MonstR (Mobile)|Hungry MonstR]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jelly%20Glutton.png]]||[[Jelly Glutton (Mobile)|Jelly Glutton]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jetpack%20Joyride.png]]||[[Jetpack Joyride (Mobile)|Jetpack Joyride]]||N/A||N/A
