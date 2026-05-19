@@ -1,0 +1,15 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]<br>[[My Singing Monsters (Cross Platform)|Main Set]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror%20Islands).png]]<br>[[My Singing Monsters (Cross Platform [Mirror Islands]|Mirror Islands]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]<br>[[My Singing Monsters (Cross Platform [Monster Book]|Monster Book]]
+|}
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]My Singing Monsters [Main Achievements]
+|-
+|<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b59444aa-a650-4fec-8527-2c2c279fbdbf" />
+|}
+* Achievements were created by [[CyndaquilPlays (User)|CyndaquilPlays]]
+== Description ==
+My Singing Monsters is a town building game about filling islands with monsters. The monsters create a song over time, each unique species of monster adds to the song.
