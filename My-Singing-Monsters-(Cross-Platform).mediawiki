@@ -13,3 +13,227 @@
 * Achievements were created by [[CyndaquilPlays (User)|CyndaquilPlays]]
 == Description ==
 My Singing Monsters is a town building game about filling islands with monsters. The monsters create a song over time, each unique species of monster adds to the song.
+== Achievements ==
+* Note, this is a work in progress.
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Monster-Handler in Training!||2||Tutorial
+|-
+|colspan="4"|Successfully learn how to use the Breeding Structure
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||You Plant a Seed, It Settles in… and Then It Bursts!||4||Quads
+|-
+|colspan="4"|Successfully add any form of Entbrat to the Monster Book on Plant Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Ghastly Visit||10||Ethereals
+|-
+|colspan="4"|Successfully breed a Ghast on Plant Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Sugarland||10||Legendary
+|-
+|colspan="4"|Successfully breed a Shugabush on Plant Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||I Am The Walrus!||10||Mythical
+|-
+|colspan="4"|Successfully breed a G'joob on Plant Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Into the Unknown!||3||Unlocking
+|-
+|colspan="4"|Purchase Cold Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Is It Cold Outside?||4||Quads
+|-
+|colspan="4"|Successfully add any form of Deedge to the Monster Book on Cold Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Shadow Encounter||10||Ethereals
+|-
+|colspan="4"|Successfully breed a Grumpyre on Cold Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Yezzir||10||Legendary
+|-
+|colspan="4"|Successfully breed a bbli$zard on Cold Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Follow the Conch||10||Mythical
+|-
+|colspan="4"|Successfully breed a Strombonin on Cold Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||One Step Closer to Space||3||Unlocking
+|-
+|colspan="4"|Purchase Air Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Take a Leap of Faith with Me||4||Quads
+|-
+|colspan="4"|Successfully add any form of Riff to the Monster Book on Air Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Artificial Being||10||Ethereals
+|-
+|colspan="4"|Successfully breed a Reebro on Air Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Yodeling for Days||10||Mythical
+|-
+|colspan="4"|Successfully breed a Yawstrich on Air Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Subnautic||3||Unlocking
+|-
+|colspan="4"|Purchase Water Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||TBA||4||Quads
+|-
+|colspan="4"|Successfully add any form of Shellbeat to the Monster Book on Water Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Crystalline Beauty||10||Ethereals
+|-
+|colspan="4"|Successfully breed a Jeeode on Water Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Super Sonar||10||Mythical
+|-
+|colspan="4"|Successfully breed an Anglow on Water Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||TBA||4||Unlocking
+|-
+|colspan="4"|Purchase Earth Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Do the Earthquake!||5||Quads
+|-
+|colspan="4"|Successfully add any form of Quarrister to the Monster Book on Earth Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Venomous Sting||10||Ethereals
+|-
+|colspan="4"|Successfully breed a Humbug on Earth Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||The Entire Circus in One!||10||Mythical
+|-
+|colspan="4"|Successfully breed a Hyehehe on Earth Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||The Dawn of Fire||5||Unlocking
+|-
+|colspan="4"|Purchase Fire Haven
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Triangulate the World||10||Quads
+|-
+|colspan="4"|Successfully add any form of Tring to the Monster Book on Fire Haven
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Musically Inclined Bug||10||Mythical
+|-
+|colspan="4"|Successfully breed a Buzzinga on Fire Haven
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Hidden in the Fire||5||Unlocking
+|-
+|colspan="4"|Purchase Fire Oasis
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Geyser Surpriser||10||Quads
+|-
+|colspan="4"|Successfully add any form of Sneyser to the Monster Book on Fire Oasis
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Bedtime Nursery||10||Mythical
+|-
+|colspan="4"|Successfully breed a Cherubble on Fire Oasis
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Lighting the Night Sky||10||Unlocking
+|-
+|colspan="4"|Purchase Light Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Colorful Display||10||Quads
+|-
+|colspan="4"|Successfully add any form of Blow't to the Monster Book on Light Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Forbidden Fruit Roll-up||10||Paironormal
+|-
+|colspan="4"|Successfully breed a Major form Shhimmer on Light Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Predicting the Future||10||Unlocking
+|-
+|colspan="4"|Purchase Psychic Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Mind Over Matter||10||Quads
+|-
+|colspan="4"|Successfully add any form of Gloptic to the Monster Book on Psychic Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Long Forgotten Puppet||10||Paironormal
+|-
+|colspan="4"|Successfully breed a Major form Hairionette on Psychic Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Tinker Bell's Sanctuary||10||Unlocking
+|-
+|colspan="4"|Purchase Faerie Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Fairy Tale Come to Life||10||Quads
+|-
+|colspan="4"|Successfully add any form of Pladdie to the Monster Book on Faerie Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Owl Eyes||10||Paironormal
+|-
+|colspan="4"|Successfully breed a Major form Owlesque on Faerie Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Rise from the Grave||10||Unlocking
+|-
+|colspan="4"|Purchase Bone Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Musical Graveyard||10||Quads
+|-
+|colspan="4"|Successfully add any form of Plinkajou to the Monster Book on Bone Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Forgotton Lighting||10||Paironormal
+|-
+|colspan="4"|Successfully breed a Major form Arcorina on Bone Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Hall of Fame||10||Gold Island
+|-
+|colspan="4"|Place a Level 15 monster from any natural island onto Gold Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Let the Performance Begin!||10||Shugafam
+|-
+|colspan="4"|Teleport a Level 15 monster over to Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||The Lead Singer||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugavox on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Rockin' Out||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugarock on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Drumbeat||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugabeats on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Banjo but No Kazoo||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugajo on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||The Lead Guitarist||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugitar on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Bass Boosted||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugabass on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Buzz Buzz||10||Shugafam
+|-
+|colspan="4"|Successfully breed a Shugabuzz on Shugabush Island
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Strong Memory||5||Extra
+|-
+|colspan="4"|Complete all 9 levels of the Memory game
+|}
+
+== Side Notes ==
+The idea here is that the quads on the following islands are what's needed for a RetroAchievements beat if this game were to get a set there.
+* Plant Island
+* Cold Island
+* Air Island
+* Water Island
+* Earth Island
+* Fire Haven
+* Fire Oasis
+* Light Island
+* Psychic Island
+* Faerie Island
+* Bone Island
+
+Islands such as ''Ethereal Island'', ''Shugabush Island'' or ''Magical Sanctum'' require teleporting monsters from other island and ''Ethereal Workshop'' works on a completely seperate system to create monsters. Since you'd already need the monsters once, it's not needed.
