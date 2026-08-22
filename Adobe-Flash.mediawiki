@@ -46,6 +46,9 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063.png]]||[[Mario Go-Cart 63 (Adobe Flash)|Mario Go-Cart 63]]||9||7
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Oswald's%20Special%20of%20the%20Day.png]]||[[Oswald's Special of the Day (Adobe Flash)|Oswald's Special of the Day]]||N/A||N/A
+|-
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Papa%20Pear.png]]||[[Papa Pear (Adobe Flash)|Papa Pear]]||11||40
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pigeon%20Trouble.png]]||[[Pigeon Trouble (Adobe Flash)|Pigeon Trouble]]||7||10
