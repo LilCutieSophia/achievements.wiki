@@ -141,5 +141,5 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle%20(UX%20Stages).png]]||[[Pokémon Shuffle (Mobile) [UX Stages]|Pokémon Shuffle (UX Stages)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water%20(Minimal%20Duck%Challenge).png]]||[[Where's My Water? (Mobile) [Minimal Duck Challenge]|Where's My Water? (Minimal Duck Challenge)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water%20(Minimal%20Duck%20Challenge).png]]||[[Where's My Water? (Mobile) [Minimal Duck Challenge]|Where's My Water? (Minimal Duck Challenge)]]||N/A||N/A
 |}
