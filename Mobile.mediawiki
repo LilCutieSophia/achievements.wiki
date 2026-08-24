@@ -28,6 +28,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Bag%It!.png]]||[[Bag It! (Mobile)|Bag It!]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Bunny%20Pancake,%20Kitty%20Milkshake.png]]||[[Bunny Pancake, Kitty Milkshake (Mobile)|Bunny Pancake, Kitty Milkshake]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/BUSH's%20Bean%20Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Candy%20Bubble%20Drop.png]]||[[Candy Bubble Drop (Mobile)|Candy Bubble Drop]]||N/A||N/A
@@ -39,6 +41,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Disney%20Emoji%20Blitz.png]]||[[Disney Emoji Blitz (Mobile)|Disney Emoji Blitz]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Dizzy%20Fruit.png]]||[[Dizzy Fruit (Mobile)|Dizzy Fruit]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/Doodle%20God%20Blitz.png]]||[[Doodle God Blitz (Cross Console)|Doodle God Blitz]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Fruit%20Ninja.png]]||[[Fruit Ninja (Mobile)|Fruit Ninja]]||N/A||N/A
 |-
@@ -54,9 +58,13 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith.png]]||[[Granny Smith (Mobile)|Granny Smith]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Grim%20Joggers.png]]||[[Grim Joggers (Mobile)|Grim Joggers]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hungry%20MonstR.png]]||[[Hungry MonstR (Mobile)|Hungry MonstR]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Ironworm.png]]||[[Ironworm (Mobile)|Ironworm]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jelly%20Glutton.png]]||[[Jelly Glutton (Mobile)|Jelly Glutton]]||N/A||N/A
 |-
@@ -76,6 +84,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Omelette%20Tycoon.png]]||[[Omelette Tycoon (Mobile)|Omelette Tycoon]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Piggy%20Wiggy.png]]||[[Piggy Wiggy (Mobile)|Piggy Wiggy]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pineapple%20Pen.png]]||[[Pineapple Pen (Mobile)|Pineapple Pen]]||N/A||N/A
@@ -86,11 +96,19 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Polly%20Bubble%20Tea%20Maker.png]]||[[Polly Bubble Tea Maker (Mobile)|Polly Bubble Tea Maker]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/PC/Poppy%20Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pou.png]]||[[Pou (Mobile)|Pou]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Restaurant%20Story:%20Christmas.png]]||[[Restaurant Story: Christmas (Mobile)|Restaurant Story: Christmas]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Run%20Cow%20Run.png]]||[[Run Cow Run (Mobile)|Run Cow Run]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Shark%20Dash.png]]||[[Shark Dash (Mobile)|Shark Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Shoot%20the%20Moon.png]]||[[Shoot the Moon (Mobile)|Shoot the Moon]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Swingworm.png]]||[[Swingworm (Mobile)|Swingworm]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Tap%20the%20Frog.png]]||[[Tap the Frog (Mobile)|Tap the Frog]]||N/A||N/A
 |-
@@ -112,6 +130,8 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 !|Total XP
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%20(No%20Reset).png]]||[[Apple Bin (Mobile) [No Reset]|Apple Bin (No Reset)]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing%20(Champion%20Climber).png]]||[[Hill Climb Racing (Mobile) [Champion Climber]|Hill Climb Racing (Champion Climber)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith (Mobile) [High Scores]|Granny Smith (High Scores)]]||N/A||N/A
 |-
