@@ -1,0 +1,14 @@
+This wiki is for the achievement pages and authors for my notepad lists.
+
+* Games can be requested via the Pull Requests or via the Discussions.
+* All achievements are made by me
+
+[[https://github.com/LilCutieSophia/achievements/blob/main/Fan%20Games.png]]
+
+There's multiple fan games featured on this page. Some examples include
+
+* [[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]] ([[PC|PC/Computer]])
+* [[Super Mario 63 (Adobe Flash)|Super Mario 63]] ([[Adobe Flash]])
+* [[Super Mario 64 Plus (PC)|Super Mario 64 Plus]] ([[PC|PC/Computer]])
+* [[Terrific Spongebob Darts (Adobe Flash)|Terrific Spongebob Dart]] ([[Adobe Flash]])
+* [[Ultra Dario (Mobile)|Ultra Dario]] ([[Mobile]])
