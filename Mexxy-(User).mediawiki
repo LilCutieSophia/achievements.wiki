@@ -8,6 +8,7 @@
 Mexxy is the username of [https://maddieverse.fandom.com/wiki/Max_Puppy Max Puppy] used on achievement sets.
 
 == Games under Mexxy ==
+=== Cross Console ===
 === [[Adobe Flash]] ===
 * [[Super Smash Flash 2 (Adobe Flash)|Super Smash Flash 2]] (Alongside [[KirbythePuff (User)|KirbythePuff]] & [[MeggyInkling (User)|MeggyInkling]])
 * [[Papa's Cheeseria (Adobe Flash)|Papa's Cheeseria]]
@@ -65,3 +66,11 @@ Mexxy is the username of [https://maddieverse.fandom.com/wiki/Max_Puppy Max Pupp
 * [[Skits Cooks (Adobe Flash)|Skits Cooks]]
 * [[Chicken Little Falling Sky (Adobe Flash)|Chicken Little Falling Sky]]
 * [[Pooh's Hunny Puzzle (Adobe Flash)|Pooh's Hunny Puzzle]] (Alongside [[SquirtleTheTurtle (User)|SquirtleTheTurtle]])
+=== [[PC|PC/Computer]] ===
+=== [[Mobile]] ===
+=== [[WebGL]] ===
+=== [[HTML5]] ===
+=== [[Shockwave]] ===
+=== [[Wii U]] ===
+=== [[Nintendo Switch]] ===
+=== [[Miscellaneous]] ===
