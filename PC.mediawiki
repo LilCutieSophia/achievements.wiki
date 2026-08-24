@@ -155,3 +155,5 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Applications/Tux%20Paint.png]]||[[Tux Paint (PC)|Tux Paint]]||N/A||N/A
 |}
+== Credits ==
+* [[DuckTales Remastered (PC)|DuckTales Remastered]] mastery badge made by [https://retroachievements.org/user/ZeeRA ZeeRA] | [https://github.com/ZeeGH @ZeeGH]
