@@ -19,6 +19,10 @@
 !|Total Achievements
 !|Total XP
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/Angry%20Video%20Game%20Nerd%20I%20&%20II%20Deluxe.png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform)|Angry Video Game Nerd I and II Deluxe]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Baldi's%20Basics%20Classic.png]]||[[Baldi's Basics Classic (PC)|Baldi's Basics Classic]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Big%20Rigs:%20Over%20the%20Road%20Racing.png]]||[[Big Rigs: Over the Road Racing (PC)|Big Rigs: Over the Road Racing]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Blue's%20Clues:%20Blue's%20ABC%20Time%20Activities.png]]||[[Blue's Clues: Blue's ABC Time Activities (PC)|Blue's Clues: Blue's ABC Time Activities]]||N/A||N/A
@@ -41,13 +45,25 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/DoodleBob%20and%20the%20Magic%20Pencil%20DX:%20Doodler's%20Cut.png]]||[[DoodleBob and the Magic Pencil DX: Doodler's Cut (PC)|DoodleBob and the Magic Pencil DX: Doodler's Cut]]||N/A||N/A
 |-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/Doodle%20God%20Blitz.png]]||[[Doodle God Blitz (Cross Console)|Doodle God Blitz]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/DuckTales%20Remastered.png]]||[[DuckTales Remastered (PC)|DuckTales Remastered]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Eggo%20Kitchen.png]]||[[Eggo Kitchen (PC)|Eggo Kitchen]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Fishdom:%20Frosty%20Splash.png]]||[[Fishdom: Frosty Splash (PC)|Fishdom: Frosty Splash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Fishdom:%20Spooky%20Splash.png]]||[[Fishdom: Spooky Splash (PC)|Fishdom: Spooky Splash]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/GabCab.png]]||[[GabCab (PC)|GabCab]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Gem%20Shop.png]]||[[Gem Shop (PC)|Gem Shop]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Geometry%20Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Gift%20Shop.png]]||[[Gift Shop (PC)|Gift Shop]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hamsterball.png]]||[[Hamsterball (PC)|Hamsterball]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hello%20Neighbor%20Alpha%202.png]]||[[Hello Neighbor Alpha 2 (PC)|Hello Neighbor Alpha 2]]||N/A||N/A
 |-
@@ -71,6 +87,8 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Piglet's%20BIG%20Game.png]]||[[Piglet's BIG Game (PC)|Piglet's BIG Game]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/PC/Poppy%20Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Sonic%20&%20Knuckles%20Collection.png]]||[[Sonic & Knuckles Collection (PC)|Sonic & Knuckles Collection]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Sonic%20R.png]]||[[Sonic R (PC)|Sonic R]]||N/A||N/A
@@ -82,6 +100,7 @@
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Super%20Mario%2064%20Plus.png]]||[[Super Mario 64 Plus (PC)|Super Mario 64 Plus]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Super%20Smash%20Bros.%20Crusade.png]]||[[Super Smash Bros. Crusade (PC)|Super Smash Bros. Crusade]]||N/A||N/A
+|-
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Thomas%20&%20Friends:%20Building%20the%20New%20Line.png]]||[[Thomas & Friends: Building the New Line (PC)|Thomas & Friends: Building the New Line]]||N/A||N/A
 |-
@@ -104,6 +123,8 @@
 !|Total Achievements
 !|Total XP
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/PC/Angry%20Video%20Game%20Nerd%20I%20&%20II%20Deluxe%20(One%20Credit%20Champ).png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform) [One Credit Champ]|Angry Video Game Nerd I and II Deluxe (One Credit Champ)]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
@@ -116,6 +137,8 @@
 !|Total XP
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Minecraft%204K.png]]||[[Minecraft 4K (PC)|Minecraft 4K]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/15w14a.png]]||[[Minecraft: Love & Hugs (PC)|Minecraft: Love & Hugs (15w14a)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Hard%20Mode.png]]||[[Plants vs. Zombies: Hard Mode [Mod] (PC)|Plants vs. Zombies: Hard Mode]]||N/A||N/A
 |-
