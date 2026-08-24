@@ -48,9 +48,9 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063.png]]||[[Mario Go-Cart 63 (Adobe Flash)|Mario Go-Cart 63]]||9||7
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Starcatcher%202.png]]||[[Mario Starcatcher 2 (Adobe Flash)|Mario Starcatcher 2]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Starcatcher%202.png]]||[[Mario Starcatcher 2 (Adobe Flash)|Mario Starcatcher 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/McDonald's%20Video%20Game.png]]||[[McDonald's Video Game (Adobe Flash)|McDonald's Video Game]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/McDonald's%20Video%20Game.png]]||[[McDonald's Video Game (Adobe Flash)|McDonald's Video Game]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Oswald's%20Ice%20Cream%Cone.png]]||[[Oswald's Ice Cream Cone (Adobe Flash)|Oswald's Ice Cream Cone]]||N/A||N/A
 |-
@@ -100,9 +100,9 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Tom%20and%20Jerry%20in%20Rig-A-Bridge.png]]||[[Tom & Jerry: Rig-A-Bridge (Adobe Flash)|Tom & Jerry: Rig-A-Bridge]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%20:%20Woody%20to%20the%20Rescue.png]]||[[Toy Story: Woody to the Rescue (Adobe Flash)|Toy Story: Woody to the Rescue]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%20:%20Woody%20to%20the%20Rescue.png]]||[[Toy Story: Woody to the Rescue (Adobe Flash)|Toy Story: Woody to the Rescue]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%20:%20Woody's%20Big%20Escape.png]]||[[Toy Story: Woody's Big Escape (Adobe Flash)|Toy Story: Woody's Big Escape]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%20:%20Woody's%20Big%20Escape.png]]||[[Toy Story: Woody's Big Escape (Adobe Flash)|Toy Story: Woody's Big Escape]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%203:%20Bonnie's%20Flashlight%20Fun.png]]||[[Toy Story 3: Bonnie's Flashlight Fun (Adobe Flash)|Toy Story 3: Bonnie's Flashlight Fun]]||7||20
 |-
