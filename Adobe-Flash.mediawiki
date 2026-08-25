@@ -22,95 +22,99 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/A%20Twiddlebug%20Tool%20Adventure.png]]||[[A Twiddlebug Tool Adventure (Adobe Flash)|A Twiddlebug Tool Adventure]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/A Twiddlebug Tool Adventure.png]]||[[A Twiddlebug Tool Adventure (Adobe Flash)|A Twiddlebug Tool Adventure]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Agent%20P%20Strikes%20Back.png]]||[[Agent P Strikes Back (Adobe Flash)|Agent P Strikes Back]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Agent P Strikes Back.png]]||[[Agent P Strikes Back (Adobe Flash)|Agent P Strikes Back]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Bullet%20Bill.png]]||[[Bullet Bill (Adobe Flash)|Bullet Bill]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Bullet Bill.png]]||[[Bullet Bill (Adobe Flash)|Bullet Bill]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Bullet%20Bill%202.png]]||[[Bullet Bill 2 (Adobe Flash)|Bullet Bill 2]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Bullet Bill 2.png]]||[[Bullet Bill 2 (Adobe Flash)|Bullet Bill 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Bullet%20Bill%203.png]]||[[Bullet Bill 3 (Adobe Flash)|Bullet Bill 3]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Bullet Bill 3.png]]||[[Bullet Bill 3 (Adobe Flash)|Bullet Bill 3]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Candy%20Crush.png]]||[[Candy Crush (Adobe Flash)|Candy Crush]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Candy Crush.png]]||[[Candy Crush (Adobe Flash)|Candy Crush]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Chicken%20Little%20Falling%20Sky.png]]||[[Chicken Little Falling Sky (Adobe Flash)|Chicken Little Falling Sky]]||6||14
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Chicken Little Falling Sky.png]]||[[Chicken Little Falling Sky (Adobe Flash)|Chicken Little Falling Sky]]||6||14
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Disco%20Fiasco.png]]||[[Disco Fiasco (Adobe Flash)|Disco Fiasco]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Disco Fiasco.png]]||[[Disco Fiasco (Adobe Flash)|Disco Fiasco]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Home%20Sheep%20Home.png]]||[[Home Sheep Home (Adobe Flash)|Home Sheep Home]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Home Sheep Home.png]]||[[Home Sheep Home (Adobe Flash)|Home Sheep Home]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Homer's%20Beer%20Run.png]]||[[Homer's Beer Run (Adobe Flash)|Homer's Beer Run]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Homer's Beer Run.png]]||[[Homer's Beer Run (Adobe Flash)|Homer's Beer Run]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/How%20to%20Cook%20Everything.png]]||[[How to Cook Everything (Adobe Flash)|How to Cook Everything]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/How to Cook Everything.png]]||[[How to Cook Everything (Adobe Flash)|How to Cook Everything]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Lion%20King%20(Neopets).png]]||[[Lion King (Neopets) (Adobe Flash)|Lion King (Neopets)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Lion King (Neopets).png]]||[[Lion King (Neopets) (Adobe Flash)|Lion King (Neopets)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Go-Cart%2063.png]]||[[Mario Go-Cart 63 (Adobe Flash)|Mario Go-Cart 63]]||9||7
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Mario Go-Cart 63.png]]||[[Mario Go-Cart 63 (Adobe Flash)|Mario Go-Cart 63]]||9||7
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Mario%20Starcatcher%202.png]]||[[Mario Starcatcher 2 (Adobe Flash)|Mario Starcatcher 2]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Mario Starcatcher 2.png]]||[[Mario Starcatcher 2 (Adobe Flash)|Mario Starcatcher 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/McDonald's%20Video%20Game.png]]||[[McDonald's Video Game (Adobe Flash)|McDonald's Video Game]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/McDonald's Video Game.png]]||[[McDonald's Video Game (Adobe Flash)|McDonald's Video Game]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Oswald's%20Ice%20Cream%Cone.png]]||[[Oswald's Ice Cream Cone (Adobe Flash)|Oswald's Ice Cream Cone]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Oswald's Ice Cream%Cone.png]]||[[Oswald's Ice Cream Cone (Adobe Flash)|Oswald's Ice Cream Cone]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Oswald's%20Special%20of%20the%20Day.png]]||[[Oswald's Special of the Day (Adobe Flash)|Oswald's Special of the Day]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Oswald's Special of the Day.png]]||[[Oswald's Special of the Day (Adobe Flash)|Oswald's Special of the Day]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Papa%20Pear.png]]||[[Papa Pear (Adobe Flash)|Papa Pear]]||11||40
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Papa Pear.png]]||[[Papa Pear (Adobe Flash)|Papa Pear]]||11||40
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pigeon%20Trouble.png]]||[[Pigeon Trouble (Adobe Flash)|Pigeon Trouble]]||7||10
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Pigeon Trouble.png]]||[[Pigeon Trouble (Adobe Flash)|Pigeon Trouble]]||7||10
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pillsbury%20-%20Toaster%20Strudel:%20Breakfast%20Rush.png]]||[[Pillsbury Toaster Strudel: Breakfast Rush (Adobe Flash)|Pillsbury - Toaster Strudel: Breakfast Rush]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Pillsbury - Toaster Strudel: Breakfast Rush.png]]||[[Pillsbury Toaster Strudel: Breakfast Rush (Adobe Flash)|Pillsbury - Toaster Strudel: Breakfast Rush]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Piggy%20Wiggy.png]]||[[Piggy Wiggy (Adobe Flash)|Piggy Wiggy]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy.png]]||[[Piggy Wiggy (Adobe Flash)|Piggy Wiggy]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Piggy%20Wiggy%3:%20Nuts.png]]||[[Piggy Wiggy 3: Nuts (Adobe Flash)|Piggy Wiggy 3: Nuts]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy%3: Nuts.png]]||[[Piggy Wiggy 3: Nuts (Adobe Flash)|Piggy Wiggy 3: Nuts]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Piggy%20Wiggy%204:%20Zombie%20Edition.png]]||[[Piggy Wiggy 4: Zombie Edition(Adobe Flash)|Piggy Wiggy 4: Zombie Edition]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy 4: Zombie Edition.png]]||[[Piggy Wiggy 4: Zombie Edition(Adobe Flash)|Piggy Wiggy 4: Zombie Edition]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Piggy%20Wiggy%20Seasons.png]]||[[Piggy Wiggy Seasons (Adobe Flash)|Piggy Wiggy Seasons]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy Seasons.png]]||[[Piggy Wiggy Seasons (Adobe Flash)|Piggy Wiggy Seasons]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pooh's%20Hunny%20Puzzle.png]]||[[Pooh's Hunny Puzzle (Adobe Flash)|Pooh's Hunny Puzzle]]||9||34
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Pooh's Hunny Puzzle.png]]||[[Pooh's Hunny Puzzle (Adobe Flash)|Pooh's Hunny Puzzle]]||9||34
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Pumkin%20World.png]]||[[Pumkin World (Adobe Flash)|Pumkin World]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Pumkin World.png]]||[[Pumkin World (Adobe Flash)|Pumkin World]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Red%20Ball.png]]||[[Red Ball (Adobe Flash)|Red Ball]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Red Ball.png]]||[[Red Ball (Adobe Flash)|Red Ball]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Red%20Ball%202:%20The%20King.png]]||[[Red Ball 2: The King (Adobe Flash)|Red Ball 2: The King]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Red Ball 2: The King.png]]||[[Red Ball 2: The King (Adobe Flash)|Red Ball 2: The King]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Red%20Ball%203.png]]||[[Red Ball 3 (Adobe Flash)|Red Ball 3]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Red Ball 3.png]]||[[Red Ball 3 (Adobe Flash)|Red Ball 3]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Scrub-A-Pup.png]]||[[Scrub-A-Pup (Adobe Flash)|Scrub-A-Pup]]||8||10
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Scrub-A-Pup.png]]||[[Scrub-A-Pup (Adobe Flash)|Scrub-A-Pup]]||8||10
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Sheldon%20Cooper's%20Fun%20with%20Flags.png]]||[[Sheldon Cooper's Fun with Flags (Adobe Flash)|Sheldon Cooper's Fun with Flags]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Sheldon Cooper's Fun with Flags.png]]||[[Sheldon Cooper's Fun with Flags (Adobe Flash)|Sheldon Cooper's Fun with Flags]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Smoothie%20Operator.png]]||[[Smoothie Operator (Adobe Flash)|Smoothie Operator]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Smoothie Operator.png]]||[[Smoothie Operator (Adobe Flash)|Smoothie Operator]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Sonic%20X%20Bowling.png]]||[[Sonic X Bowling (Adobe Flash)|Sonic X Bowling]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Sonic X Bowling.png]]||[[Sonic X Bowling (Adobe Flash)|Sonic X Bowling]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Sonic%20XS.png]]||[[Sonic XS (Adobe Flash)|Sonic XS]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Sonic XS.png]]||[[Sonic XS (Adobe Flash)|Sonic XS]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Spongebob%20Kill%20Terrorist.png]]||[[Spongebob Kill Terrorist (Adobe Flash)|Spongebob Kill Terrorist]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Spongebob Kill Terrorist.png]]||[[Spongebob Kill Terrorist (Adobe Flash)|Spongebob Kill Terrorist]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Elbow%20Grease.png]]||[[SpongeBob SquarePants: Elbow Grease Scrub-Down (Adobe Flash)|SpongeBob SquarePants: Elbow Grease Scrub-Down]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Elbow Grease.png]]||[[SpongeBob SquarePants: Elbow Grease Scrub-Down (Adobe Flash)|SpongeBob SquarePants: Elbow Grease Scrub-Down]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Terrific%20Spongebob%20Darts.png]]||[[Terrific Spongebob Darts (Adobe Flash)|Terrific Spongebob Darts]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Super Mario 63.png]]||[[Super Mario 63 (Adobe Flash)|Super Mario 63]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Tom%20and%20Jerry%20in%20Refriger-Raiders.png]]||[[Tom & Jerry: Refriger-Raiders (Adobe Flash)|Tom & Jerry: Refriger-Raiders]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Super Mario 63.png]]||[[Super Smash Flash (Adobe Flash)|Super Smash Flash]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Tom%20and%20Jerry%20in%20Rig-A-Bridge.png]]||[[Tom & Jerry: Rig-A-Bridge (Adobe Flash)|Tom & Jerry: Rig-A-Bridge]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Terrific Spongebob Darts.png]]||[[Terrific Spongebob Darts (Adobe Flash)|Terrific Spongebob Darts]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%20:%20Woody%20to%20the%20Rescue.png]]||[[Toy Story: Woody to the Rescue (Adobe Flash)|Toy Story: Woody to the Rescue]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Tom and Jerry in Refriger-Raiders.png]]||[[Tom & Jerry: Refriger-Raiders (Adobe Flash)|Tom & Jerry: Refriger-Raiders]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%20:%20Woody's%20Big%20Escape.png]]||[[Toy Story: Woody's Big Escape (Adobe Flash)|Toy Story: Woody's Big Escape]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Tom and Jerry in Rig-A-Bridge.png]]||[[Tom & Jerry: Rig-A-Bridge (Adobe Flash)|Tom & Jerry: Rig-A-Bridge]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%203:%20Bonnie's%20Flashlight%20Fun.png]]||[[Toy Story 3: Bonnie's Flashlight Fun (Adobe Flash)|Toy Story 3: Bonnie's Flashlight Fun]]||7||20
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Toy Story : Woody to the Rescue.png]]||[[Toy Story: Woody to the Rescue (Adobe Flash)|Toy Story: Woody to the Rescue]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Toy%20Story%203:%20Daycare%20Dash.png]]||[[Toy Story 3: Daycare Dash(Adobe Flash)|Toy Story 3: Daycare Dash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Toy Story : Woody's Big Escape.png]]||[[Toy Story: Woody's Big Escape (Adobe Flash)|Toy Story: Woody's Big Escape]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Vintage%20Game%20Shop.png]]||[[Vintage Game Shop (Adobe Flash)|Vintage Game Shop]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Toy Story 3: Bonnie's Flashlight Fun.png]]||[[Toy Story 3: Bonnie's Flashlight Fun (Adobe Flash)|Toy Story 3: Bonnie's Flashlight Fun]]||7||20
 |-
-||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Winnie%20the%20Pooh:%20Trappin'%20the%20Backson.png]]||[[Winnie the Pooh: Trappin' the Backson (Adobe Flash)|Winnie the Pooh: Trappin' the Backson]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Toy Story 3: Daycare Dash.png]]||[[Toy Story 3: Daycare Dash(Adobe Flash)|Toy Story 3: Daycare Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Vintage Game Shop.png]]||[[Vintage Game Shop (Adobe Flash)|Vintage Game Shop]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Winnie the Pooh: Trappin' the Backson.png]]||[[Winnie the Pooh: Trappin' the Backson (Adobe Flash)|Winnie the Pooh: Trappin' the Backson]]||N/A||N/A
 |}
 === Miscellaneous Sets ===
 {| class="fandom-table"
@@ -119,5 +123,5 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Adobe%20Flash/Hacks/Red%20Ball:%20Rick%20Astley.png]]||[[Red Ball: Rick Astley [Hack] (Adobe Flash)|Red Ball: Rick Astley]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Hacks/Red Ball: Rick Astley.png]]||[[Red Ball: Rick Astley [Hack] (Adobe Flash)|Red Ball: Rick Astley]]||N/A||N/A
 |}
