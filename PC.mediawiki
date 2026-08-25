@@ -19,102 +19,102 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/Angry%20Video%20Game%20Nerd%20I%20&%20II%20Deluxe.png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform)|Angry Video Game Nerd I and II Deluxe]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/Angry Video Game Nerd I & II Deluxe.png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform)|Angry Video Game Nerd I and II Deluxe]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Baldi's%20Basics%20Classic.png]]||[[Baldi's Basics Classic (PC)|Baldi's Basics Classic]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Baldi's Basics Classic.png]]||[[Baldi's Basics Classic (PC)|Baldi's Basics Classic]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Big%20Rigs:%20Over%20the%20Road%20Racing.png]]||[[Big Rigs: Over the Road Racing (PC)|Big Rigs: Over the Road Racing]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Big Rigs: Over the Road Racing.png]]||[[Big Rigs: Over the Road Racing (PC)|Big Rigs: Over the Road Racing]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Blue's%20Clues:%20Blue's%20ABC%20Time%20Activities.png]]||[[Blue's Clues: Blue's ABC Time Activities (PC)|Blue's Clues: Blue's ABC Time Activities]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Blue's Clues: Blue's ABC Time Activities.png]]||[[Blue's Clues: Blue's ABC Time Activities (PC)|Blue's Clues: Blue's ABC Time Activities]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Burger%20Shop.png]]||[[Burger Shop (PC)|Burger Shop]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Burger Shop.png]]||[[Burger Shop (PC)|Burger Shop]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Burger%20Shop%202.png]]||[[Burger Shop 2 (PC)|Burger Shop 2]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Burger Shop 2.png]]||[[Burger Shop 2 (PC)|Burger Shop 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Cooking%20Academy,png]]||[[Cooking Academy (PC)|Cooking Academy]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Cooking Academy,png]]||[[Cooking Academy (PC)|Cooking Academy]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Cooking%20Academy%202:%20World%20Cuisine.png]]||[[Cooking Academy 2: World Cuisine (PC)|Cooking Academy 2: World Cuisine]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Cooking Academy 2: World Cuisine.png]]||[[Cooking Academy 2: World Cuisine (PC)|Cooking Academy 2: World Cuisine]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Cooking%20Academy%203:%20Recipe%20for%20Success.png]]||[[Cooking Academy 3: Recipe for Success (PC)|Cooking Academy 3: Recipe for Success]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Cooking Academy 3: Recipe for Success.png]]||[[Cooking Academy 3: Recipe for Success (PC)|Cooking Academy 3: Recipe for Success]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Digby's%20Donuts.png]]||[[Digby's Donuts (PC)|Digby's Donuts]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Digby's Donuts.png]]||[[Digby's Donuts (PC)|Digby's Donuts]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Dirt%20Track%20Racing.png]]||[[Dirt Track Racing (PC)|Dirt Track Racing]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Dirt Track Racing.png]]||[[Dirt Track Racing (PC)|Dirt Track Racing]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/DoodleBob%20and%20the%20Magic%20Pencil.png]]||[[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]]||15||68
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/DoodleBob and the Magic Pencil.png]]||[[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]]||15||68
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/DoodleBob%20and%20the%20Magic%20Pencil%20DX:%20Doodler's%20Cut.png]]||[[DoodleBob and the Magic Pencil DX: Doodler's Cut (PC)|DoodleBob and the Magic Pencil DX: Doodler's Cut]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/DoodleBob and the Magic Pencil DX: Doodler's Cut.png]]||[[DoodleBob and the Magic Pencil DX: Doodler's Cut (PC)|DoodleBob and the Magic Pencil DX: Doodler's Cut]]||N/A||N/A
 |-
-||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/Doodle%20God%20Blitz.png]]||[[Doodle God Blitz (Cross Console)|Doodle God Blitz]]||N/A||N/A
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/Doodle God Blitz.png]]||[[Doodle God Blitz (Cross Console)|Doodle God Blitz]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/DuckTales%20Remastered.png]]||[[DuckTales Remastered (PC)|DuckTales Remastered]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/DuckTales Remastered.png]]||[[DuckTales Remastered (PC)|DuckTales Remastered]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Eggo%20Kitchen.png]]||[[Eggo Kitchen (PC)|Eggo Kitchen]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Eggo Kitchen.png]]||[[Eggo Kitchen (PC)|Eggo Kitchen]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Fishdom:%20Frosty%20Splash.png]]||[[Fishdom: Frosty Splash (PC)|Fishdom: Frosty Splash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Fishdom: Frosty Splash.png]]||[[Fishdom: Frosty Splash (PC)|Fishdom: Frosty Splash]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Fishdom:%20Spooky%20Splash.png]]||[[Fishdom: Spooky Splash (PC)|Fishdom: Spooky Splash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Fishdom: Spooky Splash.png]]||[[Fishdom: Spooky Splash (PC)|Fishdom: Spooky Splash]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/GabCab.png]]||[[GabCab (PC)|GabCab]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/GabCab.png]]||[[GabCab (PC)|GabCab]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Gem%20Shop.png]]||[[Gem Shop (PC)|Gem Shop]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Gem Shop.png]]||[[Gem Shop (PC)|Gem Shop]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Geometry%20Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Geometry Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Gift%20Shop.png]]||[[Gift Shop (PC)|Gift Shop]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Gift Shop.png]]||[[Gift Shop (PC)|Gift Shop]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hamsterball.png]]||[[Hamsterball (PC)|Hamsterball]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Hamsterball.png]]||[[Hamsterball (PC)|Hamsterball]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hello%20Neighbor%20Alpha%202.png]]||[[Hello Neighbor Alpha 2 (PC)|Hello Neighbor Alpha 2]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Hello Neighbor Alpha 2.png]]||[[Hello Neighbor Alpha 2 (PC)|Hello Neighbor Alpha 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hello%20Neighbor%20Pre-Alpha.png]]||[[Hello Neighbor Pre-Alpha (PC)|Hello Neighbor Pre-Alpha]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Hello Neighbor Pre-Alpha.png]]||[[Hello Neighbor Pre-Alpha (PC)|Hello Neighbor Pre-Alpha]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/The%20Henry%20Stickmin%20Collection.png]]||[[The Henry Stickmin Collection (PC)|The Henry Stickmin Collection]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/The Henry Stickmin Collection.png]]||[[The Henry Stickmin Collection (PC)|The Henry Stickmin Collection]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Ice%20Cream%Wiggle.png]]||[[Ice Cream Wiggle (PC)|Ice Cream Wiggle]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Ice Cream%Wiggle.png]]||[[Ice Cream Wiggle (PC)|Ice Cream Wiggle]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Insaniquarium%20Deluxe.png]]||[[Insaniquarium Deluxe (PC)|Insaniquarium Deluxe]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Insaniquarium Deluxe.png]]||[[Insaniquarium Deluxe (PC)|Insaniquarium Deluxe]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Joining%20Hands.png]]||[[Joining Hands (PC)|Joining Hands]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Joining Hands.png]]||[[Joining Hands (PC)|Joining Hands]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Joining%20Hands%202.png]]||[[Joining Hands 2 (Cross Platform)|Joining Hands 2]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Joining Hands 2.png]]||[[Joining Hands 2 (Cross Platform)|Joining Hands 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Mr.%20Krabs%20Overdoses%20On%20Ketamine.png]]||[[Mr. Krabs Overdoses On Ketamine (PC)|Mr. Krabs Overdoses On Ketamine]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Mr. Krabs Overdoses On Ketamine.png]]||[[Mr. Krabs Overdoses On Ketamine (PC)|Mr. Krabs Overdoses On Ketamine]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/PAC-MAN%20Pizza%20Parlor.png]]||[[PAC-MAN Pizza Parlor (PC)|PAC-MAN Pizza Parlor]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/PAC-MAN Pizza Parlor.png]]||[[PAC-MAN Pizza Parlor (PC)|PAC-MAN Pizza Parlor]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Piglet's%20BIG%20Game.png]]||[[Piglet's BIG Game (PC)|Piglet's BIG Game]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Piglet's BIG Game.png]]||[[Piglet's BIG Game (PC)|Piglet's BIG Game]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/PC/Poppy%20Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Poppy Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Sonic%20&%20Knuckles%20Collection.png]]||[[Sonic & Knuckles Collection (PC)|Sonic & Knuckles Collection]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic & Knuckles Collection.png]]||[[Sonic & Knuckles Collection (PC)|Sonic & Knuckles Collection]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Sonic%20R.png]]||[[Sonic R (PC)|Sonic R]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic R.png]]||[[Sonic R (PC)|Sonic R]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Sonic's%20Schoolhouse.png]]||[[Sonic's Schoolhouse (PC)|Sonic's Schoolhouse]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic's Schoolhouse.png]]||[[Sonic's Schoolhouse (PC)|Sonic's Schoolhouse]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Sunky.MPEG.png]]||[[Sunky.MPEG (PC)|Sunky.MPEG]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sunky.MPEG.png]]||[[Sunky.MPEG (PC)|Sunky.MPEG]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Super%20Mario%2064%20Plus.png]]||[[Super Mario 64 Plus (PC)|Super Mario 64 Plus]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Super Mario 64 Plus.png]]||[[Super Mario 64 Plus (PC)|Super Mario 64 Plus]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Super%20Smash%20Bros.%20Crusade.png]]||[[Super Smash Bros. Crusade (PC)|Super Smash Bros. Crusade]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Super Smash Bros. Crusade.png]]||[[Super Smash Bros. Crusade (PC)|Super Smash Bros. Crusade]]||N/A||N/A
 |-
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Thomas%20&%20Friends:%20Building%20the%20New%20Line.png]]||[[Thomas & Friends: Building the New Line (PC)|Thomas & Friends: Building the New Line]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Thomas & Friends: Building the New Line.png]]||[[Thomas & Friends: Building the New Line (PC)|Thomas & Friends: Building the New Line]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Thomas%20&%20Friends:%20Misty%20Island%20Rescue.png]]||[[Thomas & Friends: Misty Island Rescue (PC)|Thomas & Friends: Misty Island Rescue]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Thomas & Friends: Misty Island Rescue.png]]||[[Thomas & Friends: Misty Island Rescue (PC)|Thomas & Friends: Misty Island Rescue]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Thomas%20&%20Friends:%20The%20Great%20Festival%20Adventure.png]]||[[Thomas & Friends: The Great Festival Adventure (PC)|Thomas & Friends: The Great Festival Adventure]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Thomas & Friends: The Great Festival Adventure.png]]||[[Thomas & Friends: The Great Festival Adventure (PC)|Thomas & Friends: The Great Festival Adventure]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Thomas%20&%20Friends:%20Trouble%20on%20the%20Tracks.png]]||[[Thomas & Friends: Trouble on the Tracks (PC)|Thomas & Friends: Trouble on the Tracks]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Thomas & Friends: Trouble on the Tracks.png]]||[[Thomas & Friends: Trouble on the Tracks (PC)|Thomas & Friends: Trouble on the Tracks]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Thomas%20and%20the%20Magic%20Railroad:%20Print%20Studio.png]]||[[Thomas and the Magic Railroad: Print Studio (PC)|Thomas and the Magic Railroad: Print Studio]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Thomas and the Magic Railroad: Print Studio.png]]||[[Thomas and the Magic Railroad: Print Studio (PC)|Thomas and the Magic Railroad: Print Studio]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Tigger's%20Honey%20Hunt.png]]||[[Tigger's Honey Hunt (PC)|Tigger's Honey Hunt]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Tigger's Honey Hunt.png]]||[[Tigger's Honey Hunt (PC)|Tigger's Honey Hunt]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Toy%20Story%202:%20Buzz%20Lightyear%20to%20the%20Rescue!.png]]||[[Toy Story 2: Buzz Lightyear to the Rescue! (PC)|Toy Story 2: Buzz Lightyear to the Rescue!]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Toy Story 2: Buzz Lightyear to the Rescue!.png]]||[[Toy Story 2: Buzz Lightyear to the Rescue! (PC)|Toy Story 2: Buzz Lightyear to the Rescue!]]||N/A||N/A
 |}
 === Companion Sets ===
 {| class="fandom-table"
@@ -123,11 +123,11 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/PC/Angry%20Video%20Game%20Nerd%20I%20&%20II%20Deluxe%20(One%20Credit%20Champ).png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform) [One Credit Champ]|Angry Video Game Nerd I and II Deluxe (One Credit Champ)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Angry Video Game Nerd I & II Deluxe (One Credit Champ).png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform) [One Credit Champ]|Angry Video Game Nerd I and II Deluxe (One Credit Champ)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters (Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters (Monster Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
 |}
 === Miscellaneous Sets ===
 {| class="fandom-table"
@@ -136,15 +136,15 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Minecraft%204K.png]]||[[Minecraft 4K (PC)|Minecraft 4K]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Minecraft 4K.png]]||[[Minecraft 4K (PC)|Minecraft 4K]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/15w14a.png]]||[[Minecraft: Love & Hugs (PC)|Minecraft: Love & Hugs (15w14a)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/15w14a.png]]||[[Minecraft: Love & Hugs (PC)|Minecraft: Love & Hugs (15w14a)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Hard%20Mode.png]]||[[Plants vs. Zombies: Hard Mode [Mod] (PC)|Plants vs. Zombies: Hard Mode]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Hacks & Mods/Plants vs. Zombies: Hard Mode.png]]||[[Plants vs. Zombies: Hard Mode [Mod] (PC)|Plants vs. Zombies: Hard Mode]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Plants%20vs.%20Zombies:%20Paint%20Pack.png]]||[[Plants vs. Zombies: Paint Pack [Mod] (PC)|Plants vs. Zombies: Paint Pack]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Hacks & Mods/Plants vs. Zombies: Paint Pack.png]]||[[Plants vs. Zombies: Paint Pack [Mod] (PC)|Plants vs. Zombies: Paint Pack]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Hacks%20&%20Mods/Waluigi's%20Basics%20in%20Wah%20and%20Whonders.png]]||[[Waluigi's Basics in Wah and Whonders [Mod] (PC)|Waluigi's Basics in Wah and Whonders]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Hacks & Mods/Waluigi's Basics in Wah and Whonders.png]]||[[Waluigi's Basics in Wah and Whonders [Mod] (PC)|Waluigi's Basics in Wah and Whonders]]||N/A||N/A
 |}
 == List of Applications ==
 {| class="fandom-table"
@@ -153,7 +153,7 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Applications/Tux%20Paint.png]]||[[Tux Paint (PC)|Tux Paint]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Applications/Tux Paint.png]]||[[Tux Paint (PC)|Tux Paint]]||N/A||N/A
 |}
 == Credits ==
 * [[DuckTales Remastered (PC)|DuckTales Remastered]] mastery badge made by [https://retroachievements.org/user/ZeeRA ZeeRA] | [https://github.com/ZeeGH @ZeeGH]
