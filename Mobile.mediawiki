@@ -20,107 +20,177 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Kitchen%20Carnage.png]]||[[Annoying Orange: Kitchen Carnage (Mobile)|Annoying Orange: Kitchen Carnage]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Angry Gran Run.png]]||[[Angry Gran Run (Mobile)|Angry Gran Run]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Annoying%20Orange:%20Splatter%20Up!.png]]||[[Annoying Orange: Splatter Up! (Mobile)|Annoying Orange: Splatter Up!]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Annoying Orange: Kitchen Carnage.png]]||[[Annoying Orange: Kitchen Carnage (Mobile)|Annoying Orange: Kitchen Carnage]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin.png]]||[[Apple Bin (Mobile)|Apple Bin]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Annoying Orange: Splatter Up!.png]]||[[Annoying Orange: Splatter Up! (Mobile)|Annoying Orange: Splatter Up!]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Bag%It!.png]]||[[Bag It! (Mobile)|Bag It!]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Apple Bin.png]]||[[Apple Bin (Mobile)|Apple Bin]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Bunny%20Pancake,%20Kitty%20Milkshake.png]]||[[Bunny Pancake, Kitty Milkshake (Mobile)|Bunny Pancake, Kitty Milkshake]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bad Piggies.png]]||[[Bad Piggies (Mobile)|Bad Piggies]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/BUSH's%20Bean%20Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bag It!.png]]||[[Bag It! (Mobile)|Bag It!]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Candy%20Bubble%20Drop.png]]||[[Candy Bubble Drop (Mobile)|Candy Bubble Drop]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bubble Blast 2.png]]||[[Bubble Blast 2 (Mobile)|Bubble Blast 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Checkout%20Challenge.png]]||[[Checkout Challenge (Mobile)|Checkout Challenge]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bubble Blast Boxes.png]]||[[Bubble Blast Boxes (Mobile)|Bubble Blast Boxes]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Despicable%20Me:%20Minion$20Rush.png]]||[[Despicable Me: Minion Rush (Mobile)|Despicable Me: Minion Rush]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bubble Blast Halloween.png]]||[[Bubble Blast Halloween (Mobile)|Bubble Blast Halloween]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Disney%20Emoji%20Blitz.png]]||[[Disney Emoji Blitz (Mobile)|Disney Emoji Blitz]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bubble Blast Holiday.png]]||[[Bubble Blast Holiday (Mobile)|Bubble Blast Holiday]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Dizzy%20Fruit.png]]||[[Dizzy Fruit (Mobile)|Dizzy Fruit]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bubble Blast Sports.png]]||[[Bubble Blast Sports (Mobile)|Bubble Blast Sports]]||N/A||N/A
 |-
-||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/Doodle%20God%20Blitz.png]]||[[Doodle God Blitz (Cross Console)|Doodle God Blitz]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bubble Blast Valentines.png]]||[[Bubble Blast Valentines (Mobile)|Bubble Blast Valentines]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Fruit%20Ninja.png]]||[[Fruit Ninja (Mobile)|Fruit Ninja]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Burger (Magma Mobile).png]]||[[Burger (Magma Mobile) (Mobile)|Burger (Magma Mobile)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Garfield%20Puzzle%20Buffet.png]]||[[Garfield Puzzle Buffet (Mobile)|Garfield Puzzle Buffet]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Burger: Big Ferdinand.png]]||[[Burger: Big Ferdinand (Mobile)|Burger: Big Ferdinand]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Geometry%20Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Burger Shop.png]]||[[Burger Shop (Mobile)|Burger Shop]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Geometry520Dash%20Meltdown.png]]||[[Geometry Dash Meltdown (Mobile)|Geometry Dash Meltdown]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Burger Shop 2.png]]||[[Burger Shop 2 (Mobile)|Burger Shop 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Geometry520Dash%20SubZero.png]]||[[Geometry Dash SubZero (Mobile)|Geometry Dash SubZero]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Bunny Pancake, Kitty Milkshake.png]]||[[Bunny Pancake, Kitty Milkshake (Mobile)|Bunny Pancake, Kitty Milkshake]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Geometry520Dash%20World.png]]||[[Geometry Dash World (Mobile)|Geometry Dash World]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/BUSH's Bean Dash.png]]||[[BUSH's Bean Dash (Mobile)|BUSH's Bean Dash]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith.png]]||[[Granny Smith (Mobile)|Granny Smith]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Candy Bubble Drop.png]]||[[Candy Bubble Drop (Mobile)|Candy Bubble Drop]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Grim%20Joggers.png]]||[[Grim Joggers (Mobile)|Grim Joggers]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Checkout Challenge.png]]||[[Checkout Challenge (Mobile)|Checkout Challenge]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Despicable Me: Minion$20Rush.png]]||[[Despicable Me: Minion Rush (Mobile)|Despicable Me: Minion Rush]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hungry%20MonstR.png]]||[[Hungry MonstR (Mobile)|Hungry MonstR]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Disney Emoji Blitz.png]]||[[Disney Emoji Blitz (Mobile)|Disney Emoji Blitz]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Ironworm.png]]||[[Ironworm (Mobile)|Ironworm]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Dizzy Fruit.png]]||[[Dizzy Fruit (Mobile)|Dizzy Fruit]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jelly%20Glutton.png]]||[[Jelly Glutton (Mobile)|Jelly Glutton]]||N/A||N/A
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/Doodle God Blitz.png]]||[[Doodle God Blitz (Cross Console)|Doodle God Blitz]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Jetpack%20Joyride.png]]||[[Jetpack Joyride (Mobile)|Jetpack Joyride]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Dr. Panda Restaurant 2.png]]||[[Dr. Panda Restaurant 2 (Mobile)|Dr. Panda Restaurant 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Joining%20Hands.png]]||[[Joining Hands (Mobile)|Joining Hands]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Dumb Ways to Die.png]]||[[Dumb Ways to Die (Mobile)|Dumb Ways to Die]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/Joining%20Hands%202.png]]||[[Joining Hands 2 (Cross Platform)|Joining Hands 2]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Feed the Fat.png]]||[[Feed the Fat (Mobile)|Feed the Fat]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Monsters%20University.png]]||[[Monsters University (Mobile)|Monsters University]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Fish Out of Water.png]]||[[Fish Out of Water (Mobile)|Fish Out of Water]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/My%20Little%20Pony:%20Magic%20Princess.png]]||[[My Little Pony: Magic Princess (Mobile)|My Little Pony: Magic Princess]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Fruit Ninja.png]]||[[Fruit Ninja (Mobile)|Fruit Ninja]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/My%20Mammott.png]]||[[My Mammott (Mobile)|My Mammott]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Garfield Puzzle Buffet.png]]||[[Garfield Puzzle Buffet (Mobile)|Garfield Puzzle Buffet]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/My%20PomPom.png]]||[[My PomPom (Mobile)|My PomPom]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Geometry Dash.png]]||[[Geometry Dash (Cross Platform)|Geometry Dash]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Geometry520Dash Meltdown.png]]||[[Geometry Dash Meltdown (Mobile)|Geometry Dash Meltdown]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Omelette%20Tycoon.png]]||[[Omelette Tycoon (Mobile)|Omelette Tycoon]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Geometry520Dash SubZero.png]]||[[Geometry Dash SubZero (Mobile)|Geometry Dash SubZero]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Piggy%20Wiggy.png]]||[[Piggy Wiggy (Mobile)|Piggy Wiggy]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Geometry520Dash World.png]]||[[Geometry Dash World (Mobile)|Geometry Dash World]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pineapple%20Pen.png]]||[[Pineapple Pen (Mobile)|Pineapple Pen]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Granny Smith.png]]||[[Granny Smith (Mobile)|Granny Smith]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pocoyo%20Arcade%20Games.png]]||[[Pocoyo Arcade Games (Mobile)|Pocoyo Arcade Games]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Grim Joggers.png]]||[[Grim Joggers (Mobile)|Grim Joggers]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle.png]]||[[Pokémon Shuffle (Mobile)|Pokémon Shuffle]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Hill Climb Racing.png]]||[[Hill Climb Racing (Mobile)|Hill Climb Racing]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Polly%20Bubble%20Tea%20Maker.png]]||[[Polly Bubble Tea Maker (Mobile)|Polly Bubble Tea Maker]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Hot Ham Tower.png]]||[[Hot Ham Tower (Mobile)|Hot Ham Tower]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Console/PC/Poppy%20Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Hungry MonstR.png]]||[[Hungry MonstR (Mobile)|Hungry MonstR]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pou.png]]||[[Pou (Mobile)|Pou]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Ironworm.png]]||[[Ironworm (Mobile)|Ironworm]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Restaurant%20Story:%20Christmas.png]]||[[Restaurant Story: Christmas (Mobile)|Restaurant Story: Christmas]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Jelly Glutton.png]]||[[Jelly Glutton (Mobile)|Jelly Glutton]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Run%20Cow%20Run.png]]||[[Run Cow Run (Mobile)|Run Cow Run]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Jetpack Joyride.png]]||[[Jetpack Joyride (Mobile)|Jetpack Joyride]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Shark%20Dash.png]]||[[Shark Dash (Mobile)|Shark Dash]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Joining Hands.png]]||[[Joining Hands (Mobile)|Joining Hands]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Shoot%20the%20Moon.png]]||[[Shoot the Moon (Mobile)|Shoot the Moon]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Joining Hands 2.png]]||[[Joining Hands 2 (Cross Platform)|Joining Hands 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Swingworm.png]]||[[Swingworm (Mobile)|Swingworm]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/LEGO Duplo: Food.png]]||[[LEGO Duplo: Food|LEGO Duplo: Food]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Tap%20the%20Frog.png]]||[[Tap the Frog (Mobile)|Tap the Frog]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Little Panda's Chinese Recipes.png]]||[[Little Panda's Chinese Recipes (Mobile)|Little Panda's Chinese Recipes]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Thomas%20Game%20Pack.png]]||[[Thomas Game Pack (Mobile)|Thomas Game Pack]]||15||39
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Monsters University.png]]||[[Monsters University (Mobile)|Monsters University]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Toy%20Story%20-%20Smash%20It!.png]]||[[Toy Story: Smash It! (Mobile)|Toy Story: Smash It!]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/My Little Pony: Magic Princess.png]]||[[My Little Pony: Magic Princess (Mobile)|My Little Pony: Magic Princess]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Triple%20Candy.png]]||[[Triple Candy (Mobile)|Triple Candy]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/My Mammott.png]]||[[My Mammott (Mobile)|My Mammott]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water.png]]||[[Where's My Water? (Mobile)|Where's My Water?]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/My PomPom.png]]||[[My PomPom (Mobile)|My PomPom]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Wreck-It%20Ralph.png]]||[[Wreck-It Ralph (Mobile)|Wreck-It Ralph]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters.png]]||[[My Singing Monsters (Cross Platform)|My Singing Monsters]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/My Singing Monsters: Dawn of Fire.png]]||[[My Singing Monsters: Dawn of Fire (Mobile)|My Singing Monsters: Dawn of Fire]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Noogra Nuts.png]]||[[Noogra Nuts (Mobile)|Noogra Nuts]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Omelette Tycoon.png]]||[[Omelette Tycoon (Mobile)|Omelette Tycoon]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pancake Tower.png]]||[[Pancake Tower (Mobile)|Pancake Tower]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pill Mania.png]]||[[Pill Mania (Mobile)|Pill Mania]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Piggy Wiggy.png]]||[[Piggy Wiggy (Mobile)|Piggy Wiggy]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pineapple Pen.png]]||[[Pineapple Pen (Mobile)|Pineapple Pen]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Pixel Gun 3D.png]]||[[Pixel Gun 3D (Cross Platform)|Pixel Gun 3D]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pocoyo Arcade Games.png]]||[[Pocoyo Arcade Games (Mobile)|Pocoyo Arcade Games]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pokemon Shuffle.png]]||[[Pokémon Shuffle (Mobile)|Pokémon Shuffle]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Polly Bubble Tea Maker.png]]||[[Polly Bubble Tea Maker (Mobile)|Polly Bubble Tea Maker]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Poppy Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pou.png]]||[[Pou (Mobile)|Pou]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Restaurant Story: Christmas.png]]||[[Restaurant Story: Christmas (Mobile)|Restaurant Story: Christmas]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Run Cow Run.png]]||[[Run Cow Run (Mobile)|Run Cow Run]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Shark Dash.png]]||[[Shark Dash (Mobile)|Shark Dash]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Shoot the Moon.png]]||[[Shoot the Moon (Mobile)|Shoot the Moon]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Spoon Mania.png]]||[[Spoon Mania (Mobile)|Spoon Mania]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Stack Rabbit.png]]||[[Stack Rabbit (Mobile)|Stack Rabbit]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Subway Surfers.png]]||[[Subway Surfers (Mobile)|Subway Surfers]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Swingworm.png]]||[[Swingworm (Mobile)|Swingworm]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Tap the Frog.png]]||[[Tap the Frog (Mobile)|Tap the Frog]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Tap the Frog: Doodle.png]]||[[Tap the Frog: Doodle (Mobile)|Tap the Frog: Doodle]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Tape It Up!.png]]||[[Tape It Up! (Mobile)|Tape It Up!]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Temple Run.png]]||[[Temple Run (Mobile)|Temple Run]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Thomas Game Pack.png]]||[[Thomas Game Pack (Mobile)|Thomas Game Pack]]||15||39
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Toy Story - Smash It!.png]]||[[Toy Story: Smash It! (Mobile)|Toy Story: Smash It!]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Triple Candy.png]]||[[Triple Candy (Mobile)|Triple Candy]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Where's My Water.png]]||[[Where's My Water? (Mobile)|Where's My Water?]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Wreck-It Ralph.png]]||[[Wreck-It Ralph (Mobile)|Wreck-It Ralph]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/ZombieBoy.png]]||[[ZombieBoy (Mobile)|ZombieBoy]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/ZombieBoy 2.png]]||[[ZombieBoy 2 (Mobile)|ZombieBoy 2]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/ZombieGirl.png]]||[[ZombieGirl (Mobile)|ZombieGirl]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/ZombieGirl 2.png]]||[[ZombieGirl 2 (Mobile)|ZombieGirl 2]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/ZombieGirl S: Sisters.png]]||[[ZombieGirl S: Sisters (Mobile)|ZombieGirl S: Sisters]]||N/A||N/A
 |}
 === Companion Sets ===
 {| class="fandom-table"
@@ -129,17 +199,17 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Apple%20Bin%20(No%20Reset).png]]||[[Apple Bin (Mobile) [No Reset]|Apple Bin (No Reset)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Apple Bin (No Reset).png]]||[[Apple Bin (Mobile) [No Reset]|Apple Bin (No Reset)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Hill%20Climb%20Racing%20(Champion%20Climber).png]]||[[Hill Climb Racing (Mobile) [Champion Climber]|Hill Climb Racing (Champion Climber)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Hill Climb Racing (Champion Climber).png]]||[[Hill Climb Racing (Mobile) [Champion Climber]|Hill Climb Racing (Champion Climber)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Granny%20Smith%20(High%20Scores).png]]||[[Granny Smith (Mobile) [High Scores]|Granny Smith (High Scores)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Granny Smith (High Scores).png]]||[[Granny Smith (Mobile) [High Scores]|Granny Smith (High Scores)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters (Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Cross%20Platform/My%20Singing%20Monsters%20(Monster%20Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters (Monster Book).png]]||[[My Singing Monsters (Cross Platform) [Monster Book]|My Singing Monsters (Monster Book)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Pokemon%20Shuffle%20(UX%20Stages).png]]||[[Pokémon Shuffle (Mobile) [UX Stages]|Pokémon Shuffle (UX Stages)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pokemon Shuffle (UX Stages).png]]||[[Pokémon Shuffle (Mobile) [UX Stages]|Pokémon Shuffle (UX Stages)]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Mobile/Where's%20My%20Water%20(Minimal%20Duck%20Challenge).png]]||[[Where's My Water? (Mobile) [Minimal Duck Challenge]|Where's My Water? (Minimal Duck Challenge)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Where's My Water (Minimal Duck Challenge).png]]||[[Where's My Water? (Mobile) [Minimal Duck Challenge]|Where's My Water? (Minimal Duck Challenge)]]||N/A||N/A
 |}
