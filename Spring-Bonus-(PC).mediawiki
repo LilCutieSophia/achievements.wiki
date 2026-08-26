@@ -96,3 +96,10 @@ Spring Bonus is a 2017 match 3 game created by Grey Alien Games. The game featur
 |- 
 |colspan="4"|Complete Level 87 through Level 100 on Timed mode in a single session
 |}
+== Totals ==
+{| class="fandom-table"
+!|Total Achievements
+!|Total XP
+|-
+|20||172
+|}
