@@ -1,0 +1,98 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/Computers/PC/Spring Bonus.png]] Spring Bonus
+|-
+|<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f2ce9bc9-6263-4c4a-94bb-8be80918c358" />
+|-
+|* Also check out [[Spooky Bonus (PC)|Spooky Bonus]] and [[Holiday Bonus (PC)|Holiday Bonus]]!
+|}
+* Achievements were created by [[PikachuPika (User)|PikachuPika]]
+== Description==
+Spring Bonus is a 2017 match 3 game created by Grey Alien Games. The game features 100 puzzles.
+==Achievements==
+{| class="fandom-table"
+!|Icon (If supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Spring is Coming||3||Standard
+|-
+|colspan="4"|Complete Level 4 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Groundhog Day||5||Timed
+|-
+|colspan="4"|Complete Level 1 through Level 4 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Beautiful Flowers||4||Standard
+|-
+|colspan="4"|Complete Level 9 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Bonus Blooms||5||Timed
+|-
+|colspan="4"|Complete Level 5 through Level 9 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Nature's Wonderland||5||Standard
+|-
+|colspan="4"|Complete Level 17 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Gentle Breeze||10||Timed
+|-
+|colspan="4"|Complete Level 10 through Level 17 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Treat Nature with Care|||5||Standard
+|-
+|colspan="4"|Complete Level 27 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Growing Strong Branches||5||Timed
+|-
+|colspan="4"|Complete Level 18 through Level 27 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||lv37||5||Standard
+|-
+|colspan="4"|Complete Level 37 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Nature Made||10||Timed
+|-
+|colspan="4"|Complete Level 28 through Level 37 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||lv47||10||Standard
+|- 
+|colspan="4"|Complete Level 47 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Living the Big Time||10||Timed
+|-
+|colspan="4"|Complete Level 38 through Level 47 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||lv59||10||Standard
+|-
+|colspan="4"|Complete Level 59 for the first time on any mode
+|- 
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Photosynthesis||10||Timed
+|-
+|colspan="4"|Complete Level 48 through Level 59 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||lv72||10||Standard
+|- 
+|colspan="4"|Complete Level 72 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Save the Trees||10||Timed
+|-
+|colspan="4"|Complete Level 60 through Level 72 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||lv86||10||Standard
+|- 
+|colspan="4"|Complete Level 86 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Restoring Peace||10||Timed
+|-
+|colspan="4"|Complete Level 73 through Level 86 on Timed mode in a single session
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Summer's Coming||25||Standard
+|- 
+|colspan="4"|Complete Level 100 for the first time on any mode
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/No%20Badge.png]]||Saying Goodbye to Spring||10||Timed
+|- 
+|colspan="4"|Complete Level 87 through Level 100 on Timed mode in a single session
+|}
