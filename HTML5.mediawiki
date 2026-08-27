@@ -21,17 +21,17 @@ HTML5 is a web-based platform.
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Abby's%20Smoothie%20Maker.png]]||[[Abby's Smoothie Maker (HTML5)|Abby's Smoothie Maker]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Abby's Smoothie Maker.png]]||[[Abby's Smoothie Maker (HTML5)|Abby's Smoothie Maker]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Charge%20It!.png]]||[[Charge It! (HTML5)|Charge It!]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Charge It!.png]]||[[Charge It! (HTML5)|Charge It!]]||N/A||N/A
 |-
-||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Experiments.png]]||[[Cut the Rope: Experiments (HTML5)|Cut the Rope: Experiments]]||N/A||N/A
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Cut the Rope: Experiments.png]]||[[Cut the Rope: Experiments (HTML5)|Cut the Rope: Experiments]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Cut%20the%20Rope:%20Time%20Travel.png]]||[[Cut the Rope: Time Travel (HTML5)|Cut the Rope: Time Travel]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Cut the Rope: Time Travel.png]]||[[Cut the Rope: Time Travel (HTML5)|Cut the Rope: Time Travel]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Gravity%20Falls:%20Take%20Back%20the%20Falls.png]]||[[Gravity Falls: Take Back the Falls (HMTL5)|Gravity Falls: Take Back the Falls]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Gravity Falls: Take Back the Falls.png]]||[[Gravity Falls: Take Back the Falls (HMTL5)|Gravity Falls: Take Back the Falls]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Mickey's%20Blender%20Bonanza.png]]||[[Mickey's Blender Bonanza (HTML5)|Mickey's Blender Bonanza]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Mickey's Blender Bonanza.png]]||[[Mickey's Blender Bonanza (HTML5)|Mickey's Blender Bonanza]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery%20Badges/HTML5/Nick%20Jr.:%20Food%20Truck%20Festival.png]]||[[Nick Jr.: Food Truck Festival (HTML5)|Nick Jr.: Food Truck Festival]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Nick Jr.: Food Truck Festival.png]]||[[Nick Jr.: Food Truck Festival (HTML5)|Nick Jr.: Food Truck Festival]]||N/A||N/A
 |}
