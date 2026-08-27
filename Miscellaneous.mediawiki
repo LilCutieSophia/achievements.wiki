@@ -1,0 +1,46 @@
+== List of Games ==
+=== 3D Groove GX ===
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/3D Groove GX/Danny Phantom: Ghost Sweep.png]]||[[Danny Phantom: Ghost Sweep (3D Groove GX)|Danny Phantom: Ghost Sweep]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/3D Groove GX/Hamsterball Bowling.png]]||[[Hamsterball Bowling (3D Groove GX)|Hamsterball Bowling]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/3D Groove GX/Jimmy Neutron: Rescue Jet Fusion.png]]||[[Jimmy Neutron: Rescue Jet Fusion (3D Groove GX)|Jimmy Neutron: Rescue Jet Fusion]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/3D Groove GX/The SpongeBob SquarePants Movie 3D Game.png]]||[[The SpongeBob SquarePants Movie 3D Game (3D Groove GX)|The SpongeBob SquarePants Movie 3D Game]]||N/A||N/A
+|}
+=== DVD ===
+=== Java ===
+=== Minecraft===
+==== Mods ====
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Minecraft Mods/Cars and Drives (1.7.10).png]]||[[Cars and Drives (1.7.10) (Minecraft Mod)|Cars and Drives (1.7.10)]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Minecraft Mods/Flans Nerf Mod (1.7.10).png]]||[[Flans Nerf Mod (1.7.10) (Minecraft Mod)|Flans Nerf Mod (1.7.10)]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Minecraft Mods/Pixelmon (1.7.10).png]]||[[Pixelmon (1.7.10) (Minecraft Mod)|Pixelmon (1.7.10)]]||N/A||N/A
+|}
+==== Servers ====
+=== Plug-n-Play ===
+=== Scratch ===
+=== ShiVa3D ===
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/ShiVa3D/Car: Demo Tech Shiva.png]]||[[Car: Demo Tech Shiva (ShiVa3D)|Car: Demo Tech Shiva]]||N/A||N/A
+|}
+=== Unity ===
+=== Websites ===
