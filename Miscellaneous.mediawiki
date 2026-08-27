@@ -1,5 +1,6 @@
 == List of Games ==
-=== 3D Groove GX ===
+=== Main Sets ===
+==== 3D Groove GX ====
 {| class="fandom-table"
 !|Icon
 !|Game Title
@@ -14,10 +15,10 @@
 |-
 ||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/3D Groove GX/The SpongeBob SquarePants Movie 3D Game.png]]||[[The SpongeBob SquarePants Movie 3D Game (3D Groove GX)|The SpongeBob SquarePants Movie 3D Game]]||N/A||N/A
 |}
-=== DVD ===
-=== Java ===
-=== Minecraft===
-==== Mods ====
+==== DVD ====
+==== Java ====
+==== Minecraft====
+===== Mods =====
 {| class="fandom-table"
 !|Icon
 !|Game Title
@@ -30,10 +31,10 @@
 |-
 ||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Minecraft Mods/Pixelmon (1.7.10).png]]||[[Pixelmon (1.7.10) (Minecraft Mod)|Pixelmon (1.7.10)]]||N/A||N/A
 |}
-==== Servers ====
-=== Plug-n-Play ===
-=== Scratch ===
-=== ShiVa3D ===
+===== Servers =====
+==== Plug-n-Play ====
+==== Scratch ====
+==== ShiVa3D ====
 {| class="fandom-table"
 !|Icon
 !|Game Title
@@ -42,5 +43,6 @@
 |-
 ||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/ShiVa3D/Car: Demo Tech Shiva.png]]||[[Car: Demo Tech Shiva (ShiVa3D)|Car: Demo Tech Shiva]]||N/A||N/A
 |}
-=== Unity ===
-=== Websites ===
+==== Unity ====
+==== Websites ====
+=== Companion Sets ===
