@@ -60,6 +60,18 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Checkout Challenge.png]]||[[Checkout Challenge (Mobile)|Checkout Challenge]]||N/A||N/A
 |-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Cut the Rope.png]]||[[Cut the Rope (Mobile)|Cut the Rope]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Cut the Rope 2.png]]||[[Cut the Rope 2 (Mobile)|Cut the Rope 2]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Cut the Rope: Experiments.png]]||[[Cut the Rope: Experiments (Mobile)|Cut the Rope: Experiments]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Cut the Rope: Holiday Gift.png]]||[[Cut the Rope: Holiday Gift (Mobile)|Cut the Rope: Holiday Gift]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Cut the Rope: Magic.png]]||[[Cut the Rope: Magic (Mobile)|Cut the Rope: Magic]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Cut the Rope: Time Travel.png]]||[[Cut the Rope: Time Travel (Mobile)|Cut the Rope: Time Travel]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Despicable Me: Minion$20Rush.png]]||[[Despicable Me: Minion Rush (Mobile)|Despicable Me: Minion Rush]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Disney Emoji Blitz.png]]||[[Disney Emoji Blitz (Mobile)|Disney Emoji Blitz]]||N/A||N/A
