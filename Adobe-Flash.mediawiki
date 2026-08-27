@@ -64,7 +64,7 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy.png]]||[[Piggy Wiggy (Adobe Flash)|Piggy Wiggy]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy%3: Nuts.png]]||[[Piggy Wiggy 3: Nuts (Adobe Flash)|Piggy Wiggy 3: Nuts]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy 3: Nuts.png]]||[[Piggy Wiggy 3: Nuts (Adobe Flash)|Piggy Wiggy 3: Nuts]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Piggy Wiggy 4: Zombie Edition.png]]||[[Piggy Wiggy 4: Zombie Edition(Adobe Flash)|Piggy Wiggy 4: Zombie Edition]]||N/A||N/A
 |-
@@ -83,6 +83,10 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Scrub-A-Pup.png]]||[[Scrub-A-Pup (Adobe Flash)|Scrub-A-Pup]]||8||10
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Sheldon Cooper's Fun with Flags.png]]||[[Sheldon Cooper's Fun with Flags (Adobe Flash)|Sheldon Cooper's Fun with Flags]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Shrek 'n' Slide.png]]||[[Shrek 'n' Slide (Adobe Flash)|Shrek 'n' Slide]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Shrek Shreds.png]]||[[Shrek Shreds (Adobe Flash)|Shrek Shreds]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Smoothie Operator.png]]||[[Smoothie Operator (Adobe Flash)|Smoothie Operator]]||N/A||N/A
 |-
