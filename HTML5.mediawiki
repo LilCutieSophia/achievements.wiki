@@ -34,4 +34,8 @@ HTML5 is a web-based platform.
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Mickey's Blender Bonanza.png]]||[[Mickey's Blender Bonanza (HTML5)|Mickey's Blender Bonanza]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Nick Jr.: Food Truck Festival.png]]||[[Nick Jr.: Food Truck Festival (HTML5)|Nick Jr.: Food Truck Festival]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Pou (Codo Games).png]]||[[Pou (Codo Games) (HTML;5)|Pou (Codo Games)]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/HTML5/Scootaloo Can't Fly.png]]||[[Scootaloo Can't Fly (HTML5)|Scootaloo Can't Fly]]||N/A||N/A
 |}
