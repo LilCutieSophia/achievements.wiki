@@ -28,6 +28,24 @@
 |}
 ==== DVD ====
 ==== Java ====
+{| class="fandom-table"
+!|Icon
+!|Game Title
+!|Total Achievements
+!|Total XP
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Infinite Mario Bros.png]]||[[Infinite Mario Bros. (Cross Platform)|Infinite Mario Bros.]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Java/M&M's Crazy Carts.png]]||[[M&M's Crazy Carts (Java)|M&M's Crazy Cart]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Java/Monopoly (Asiadog).png]]||[[Monopoly (Asiadog) (Java)|Monopoly (Asiadog)]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Java/Monopoly (Stockholm University).png]]||[[Monopoly (Stockholm University) (Java)|Monopoly (Stockholm University)]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Java/The Sims Pinball.png]]||[[The Sims Pinball (Java)|The Sims Pinball]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Java/SpongeBob SquarePants Collapse!.png]]||[[SpongeBob SquarePants Collapse! (Java)|SpongeBob SquarePants Collapse!]]||N/A||N/A
+|}
 ==== Minecraft====
 ===== Mods =====
 {| class="fandom-table"
@@ -61,6 +79,10 @@
 !|Game Title
 !|Total Achievements
 !|Total XP
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Websites/Quick Draw!.png]]||[[Quick Draw! (Web)|Quick Draw!]]||N/A||N/A
+|-
+||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Websites/Super Mario Logan Microsite.png]]||[[Super Mario Logan Microsite (Web)|Super Mario Logan Microsite]]||N/A||N/A
 |-
 ||[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Miscellaneous/Websites/Thomas the Tank Engine & Friends: 1997 Website.png]]||[[Thomas the Tank Engine & Friends: 1997 Website (Web)|Thomas the Tank Engine & Friends: 1997 Website]]||N/A||N/A
 |}
