@@ -156,7 +156,7 @@ Mobile devices are a giant blanket term for portable devices. There's been games
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Polly Bubble Tea Maker.png]]||[[Polly Bubble Tea Maker (Mobile)|Polly Bubble Tea Maker]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Poppy Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Poppy Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Mobile/Pou.png]]||[[Pou (Mobile)|Pou]]||N/A||N/A
 |-
