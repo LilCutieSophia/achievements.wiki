@@ -91,7 +91,7 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Joining Hands 2.png]]||[[Joining Hands 2 (Cross Platform)|Joining Hands 2]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/KonoSuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire!.png]]||<small>[[KonoSuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire! (PC)|KonoSuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire!]]</small>||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/KonoSuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire!.png]]||<small>[[KonoSuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire! (Cross Platform)|KonoSuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire!]]</small>||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Mr. Krabs Overdoses On Ketamine.png]]||[[Mr. Krabs Overdoses On Ketamine (PC)|Mr. Krabs Overdoses On Ketamine]]||N/A||N/A
 |-
@@ -107,11 +107,11 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Psycho Waluigi.png]]||[[Psycho Waluigi (PC)|Psycho Waluigi]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Re:ZERO -Starting Life in Another World- The Prophecy of the Throne.png]]||[[Re:ZERO -Starting Life in Another World- The Prophecy of the Throne (PC)|Re:ZERO -Starting Life in Another World- The Prophecy of the Throne]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Re:ZERO -Starting Life in Another World- The Prophecy of the Throne.png]]||[[Re:ZERO -Starting Life in Another World- The Prophecy of the Throne (Cross Platform)|Re:ZERO -Starting Life in Another World- The Prophecy of the Throne]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic & Knuckles Collection.png]]||[[Sonic & Knuckles Collection (PC)|Sonic & Knuckles Collection]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/Cross Platform/Sonic Mania.png]]||[[Sonic Mania (Cross Platform)|Sonic Mania]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/Sonic Mania.png]]||[[Sonic Mania (Cross Platform)|Sonic Mania]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic R.png]]||[[Sonic R (PC)|Sonic R]]||N/A||N/A
 |-
