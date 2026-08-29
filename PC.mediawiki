@@ -23,6 +23,8 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Baldi's Basics Classic.png]]||[[Baldi's Basics Classic (PC)|Baldi's Basics Classic]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Berry Blast.png]]||[[Berry Blast (PC)|Berry Blast]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Big Rigs: Over the Road Racing.png]]||[[Big Rigs: Over the Road Racing (PC)|Big Rigs: Over the Road Racing]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Blue's Clues: Blue's ABC Time Activities.png]]||[[Blue's Clues: Blue's ABC Time Activities (PC)|Blue's Clues: Blue's ABC Time Activities]]||N/A||N/A
@@ -30,6 +32,12 @@
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Burger Shop.png]]||[[Burger Shop (PC)|Burger Shop]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Burger Shop 2.png]]||[[Burger Shop 2 (PC)|Burger Shop 2]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Chocolatier,png]]||[[Chocolatier (PC)|Chocolatier]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Chocolatier 2:  Secret Ingredients,png]]||[[Chocolatier 2: Secret Ingredients (PC)|Chocolatier 2: Secret Ingredients]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Chocolatier: Design by Decadence,png]]||[[Chocolatier: Design by Decadence (PC)|Chocolatier: Design by Decadence]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Cooking Academy,png]]||[[Cooking Academy (PC)|Cooking Academy]]||N/A||N/A
 |-
@@ -40,6 +48,8 @@
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Digby's Donuts.png]]||[[Digby's Donuts (PC)|Digby's Donuts]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Dirt Track Racing.png]]||[[Dirt Track Racing (PC)|Dirt Track Racing]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/Cross Platform/The Disney Afternoon Collection.png]]||[[The Disney Afternoon Collection (Cross Platform)|The Disney Afternoon Collection]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/DoodleBob and the Magic Pencil.png]]||[[DoodleBob and the Magic Pencil (PC)|DoodleBob and the Magic Pencil]]||15||68
 |-
@@ -71,7 +81,7 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/The Henry Stickmin Collection.png]]||[[The Henry Stickmin Collection (PC)|The Henry Stickmin Collection]]||N/A||N/A
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Ice Cream%Wiggle.png]]||[[Ice Cream Wiggle (PC)|Ice Cream Wiggle]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Ice Cream Wiggle.png]]||[[Ice Cream Wiggle (PC)|Ice Cream Wiggle]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Insaniquarium Deluxe.png]]||[[Insaniquarium Deluxe (PC)|Insaniquarium Deluxe]]||N/A||N/A
 |-
@@ -91,13 +101,25 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Poppy Kart.png]]||[[Poppy Kart (Cross Platform)|Poppy Kart]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Psycho Waluigi.png]]||[[Psycho Waluigi (PC)|Psycho Waluigi]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic & Knuckles Collection.png]]||[[Sonic & Knuckles Collection (PC)|Sonic & Knuckles Collection]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/Cross Platform/Sonic Mania.png]]||[[Sonic Mania (Cross Platform)|Sonic Mania]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic R.png]]||[[Sonic R (PC)|Sonic R]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic Robo Blast.png]]||[[Sonic Robo Blast (PC)|Sonic Robo Blast]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic Robo Blast 2.png]]||[[Sonic Robo Blast 2 (PC)|Sonic Robo Blast 2]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic the Hedgehog 3: Angel Island Revisited.png]]||[[Sonic the Hedgehog 3: Angel Island Revisited (PC)|Sonic the Hedgehog 3: Angel Island Revisited]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sonic's Schoolhouse.png]]||[[Sonic's Schoolhouse (PC)|Sonic's Schoolhouse]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Spring Bonus.png]]||[[Spring Bonus (PC)|Spring Bonus]]||20||172
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Squirly's Omelette.png]]||[[Squirly's Omelette (PC)|Squirly's Omelette]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Sunky.MPEG.png]]||[[Sunky.MPEG (PC)|Sunky.MPEG]]||N/A||N/A
 |-
@@ -119,7 +141,21 @@
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Tigger's Honey Hunt.png]]||[[Tigger's Honey Hunt (PC)|Tigger's Honey Hunt]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Toad and the Ancient Keys.png]]||[[Toad and the Ancient Keys (PC)|Toad and the Ancient Keys]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Toad's Typical Day.png]]||[[Toad's Typical Day (PC)|Toad's Typical Day]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Touhou 10.5: Scarlet Weather Rhapsody,png]]||[[Touhou 10.5: Scarlet Weather Rhapsody (PC)|Touhou 10.5: Scarlet Weather Rhapsody]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Touhou 12.3: Hisoutensoku,png]]||[[Touhou 12.3: Hisoutensoku (PC)|Touhou 12.3: Hisoutensoku]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Toy Story 2: Buzz Lightyear to the Rescue!.png]]||[[Toy Story 2: Buzz Lightyear to the Rescue! (PC)|Toy Story 2: Buzz Lightyear to the Rescue!]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Turbo Fiesta,png]]||[[Turbo Fiesta (PC)|Turbo Fiesta]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Turbo Pizza,png]]||[[Turbo Pizza (PC)|Turbo Pizza]]||N/A||N/A
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Turbo Subs,png]]||[[Turbo Subs (PC)|Turbo Subs]]||N/A||N/A
 |}
 === Companion Sets ===
 {| class="fandom-table"
