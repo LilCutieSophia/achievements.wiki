@@ -19,7 +19,7 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/Angry Video Game Nerd I & II Deluxe.png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform)|Angry Video Game Nerd I and II Deluxe]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/Angry Video Game Nerd I & II Deluxe.png]]||[[Angry Video Game Nerd I and II Deluxe (Cross Platform)|Angry Video Game Nerd I and II Deluxe]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Computers/PC/Baldi's Basics Classic.png]]||[[Baldi's Basics Classic (PC)|Baldi's Basics Classic]]||N/A||N/A
 |-
@@ -170,7 +170,7 @@
 !|Total Achievements
 !|Total XP
 |-
-|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Angry Video Game Nerd I & II Deluxe (One Credit Champ).png]]||[[Angry  Video Game Nerd I and II Deluxe (Cross Platform) [One Credit Champ]|Angry Video Game Nerd I and II Deluxe (One Credit Champ)]]||N/A||N/A
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Console/PC/Angry Video Game Nerd I & II Deluxe (One Credit Champ).png]]||[[Angry Video Game Nerd I and II Deluxe (Cross Platform) [One Credit Champ]|Angry Video Game Nerd I and II Deluxe (One Credit Champ)]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Cross Platform/My Singing Monsters (Mirror Islands).png]]||[[My Singing Monsters (Cross Platform) [Mirror Islands]|My Singing Monsters (Mirror Islands)]]||N/A||N/A
 |-
