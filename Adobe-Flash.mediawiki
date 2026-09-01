@@ -134,6 +134,8 @@ Adobe Flash was a web-based platform used throughout the 2000s and 2010s.
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Terrific Spongebob Darts.png]]||[[Terrific Spongebob Darts (Adobe Flash)|Terrific Spongebob Darts]]||N/A||N/A
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Thomas & Friends: Lift, Load and Haul.png]]||[[Thomas & Friends: Lift, Load and Haul (Adobe Flash)|Thomas & Friends: Lift, Load and Haul]]||N/A||N/A
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Tom and Jerry in Refriger-Raiders.png]]||[[Tom & Jerry: Refriger-Raiders (Adobe Flash)|Tom & Jerry: Refriger-Raiders]]||N/A||N/A
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Adobe Flash/Tom and Jerry in Rig-A-Bridge.png]]||[[Tom & Jerry: Rig-A-Bridge (Adobe Flash)|Tom & Jerry: Rig-A-Bridge]]||N/A||N/A
