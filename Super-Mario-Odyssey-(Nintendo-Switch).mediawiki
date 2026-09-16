@@ -31,6 +31,14 @@ Super Mario Odyssey is a 2017 collect-a-thon 3D platforming game released on the
 |-
 |colspan="4"|Defeat Topper in Cap Kingdom without throwing Cappy during the fight or getting hit
 |-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Cappy's Trust Fund||5||Purple Coins
+|-
+|colspan="4"|Collect all 50 regional Purple Coins scattered around Cap Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Personal Collection||5||Crazy Cap
+|-
+|colspan="4"|Purchase every items using the regional Purple Coins in Cap Kingdom
+|-
 |[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||The First of Many||2||Story
 |-
 |colspan="4"|Collect "Our First Power Moon" in Cascade Kingdom
@@ -57,7 +65,7 @@ Super Mario Odyssey is a 2017 collect-a-thon 3D platforming game released on the
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Explosive Passion||4||Boss Challenges
 |-
-|colspan="4"|Defeat Hariet in Sand Kingdom without hitting the big bomb back at her and without jumping
+|colspan="4"|Defeat Hariet in Sand Kingdom without hitting the big bomb back at her
 |-
 |[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Underground Arm Wrestling Competition||3||Story
 |-
@@ -70,4 +78,8 @@ Super Mario Odyssey is a 2017 collect-a-thon 3D platforming game released on the
 |[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Sand in Your Shoes||5||Kingdom Completion
 |-
 |colspan="4"|Deposit a total of 16 moons into the Odyssey from Sand Kingdom and power up the ship
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Trekking in the Desert||5||Trace Walking
+|-
+|colspan="4"|Obtain a perfect score of 100 points on the Koopa Freerunning course in Sand Kingdom
 |}
