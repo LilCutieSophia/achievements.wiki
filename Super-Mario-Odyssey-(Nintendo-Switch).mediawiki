@@ -1,0 +1,73 @@
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Nintendo Switch/Super Mario Odyssey.png]][[Super Mario Odyssey (Nintendo Switch)|Main Set]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Nintendo Switch/Super Mario Odyssey (Low Captures).png]][[Super Mario Odyssey (Nintendo Switch) [Low Captures]|Low Captures]]
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Nintendo Switch/Super Mario Odyssey (Minimal Mario Challenge).png]][[Super Mario Odyssey (Nintendo Switch) [Minimal Mario Challenge]|Minimal Mario Challenge]]
+|}
+{| class="fandom-table"
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/main/Mastery Badges/Nintendo Switch/Super Mario Odyssey.png]]Super Mario Odyssey [Main]
+|-
+|}
+* Achievements created by [[SweetApple]] and [[KirbythePuff]]
+
+== Description ==
+
+Super Mario Odyssey is a 2017 collect-a-thon 3D platforming game released on the Nintendo Switch. Bowser has kidnapped the princess yet again and it's up to Mario and his new companion, Cappy, to stop the King of the Koopas!
+
+== Achievements ==
+* Note, this is a work in progress
+{| class="fandom-table"
+!|Icon (If Supplied)
+!|Title
+!|XP
+!|Type
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Learning the Art of the Cap|||2||Story
+|-
+|colspan="4"|Defeat Topper for the first time in Cap Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Fancy Seeing You||3||Boss Challenges
+|-
+|colspan="4"|Defeat Topper in Cap Kingdom without throwing Cappy during the fight or getting hit
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||The First of Many||2||Story
+|-
+|colspan="4"|Collect "Our First Power Moon" in Cascade Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Battle of the Upper Class||2||Story
+|-
+|colspan="4"|Defeat Madame Broode and collect "Multi Moon Atop the Falls" in Cascade Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Soar to the Skies||2||Kingdom Completion
+|-
+|colspan="4"|Deposit a total of 5 power moons into the Odyssey from Cascade Kingdom and restore the ship
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||As Far as the Eye Can See||2||Story
+|-
+|colspan="4"|Collect "Atop the Highest Tower" in Sand Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Invisible to the Naked Eye||2||Story
+|-
+|colspan="4"|Collect "Moon Shards in the Sand" in Sand Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Twintailed Trouble||3||Story
+|-
+|colspan="4"|Defeat Hariet at the top of the Inverted Pyramid and collect "Showdown on the Inverted Pyramid" in Sand Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Explosive Passion||4||Boss Challenges
+|-
+|colspan="4"|Defeat Hariet in Sand Kingdom without hitting the big bomb back at her and without jumping
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Underground Arm Wrestling Competition||3||Story
+|-
+|colspan="4"|Defeat Knucklotec in the Deepest Underground and collect "The Hole in the Desert" in Sand Kingdom
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Stop Hitting Yourself||4||Boss Challenges
+|-
+|colspan="4"|Defeat Knucklotec in Sand Kingdom without throwing Cappy more than 3 times or getting hit
+|-
+|[[https://github.com/LilCutieSophia/achievements/blob/ac8757e668cba2c0b68f0783a9e7ddc69522c1b2/No%20Badge.png]]||Sand in Your Shoes||5||Kingdom Completion
+|-
+|colspan="4"|Deposit a total of 16 moons into the Odyssey from Sand Kingdom and power up the ship
+|}
